@@ -1,10 +1,12 @@
 ---
 title: 認可
+fullName: Authorization
 description: その人に、その操作をしていい権限があるかを確認すること。
 tags: [web, auth]
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-27
 related:
+  - web/auth/authentication
   - web/auth/session
   - web/auth/token
   - web/http/status-code

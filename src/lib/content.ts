@@ -27,7 +27,7 @@ export type Heading = { depth: 2 | 3; text: string; id: string };
 export type Doc = {
   node: Node;
   body: string;
-  /** 略語の正式名称（frontmatter の fullName）。タイトルの横に小さく出す */
+  /** 略語の正式名称や英訳（frontmatter の fullName）。タイトルの横に小さく出す */
   fullName?: string;
   updated?: string;
   tags: string[];

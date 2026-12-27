@@ -10,6 +10,7 @@ check:
     a: セッションは情報をサーバーに保存する。JWT はトークン自体に情報が入っている。
 notes:
   - web/http/cookie
+  - web/auth/authentication
   - web/auth/session
   - web/auth/token
   - web/http/header
