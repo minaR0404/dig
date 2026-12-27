@@ -21,6 +21,7 @@
 | `typescript/` | TypeScript |
 | `react/` | React |
 | `nextjs/` | Next.js |
+| `azure/` | Azure（Entra ID など、社内で使うサービス） |
 | `tools/` | 開発ツール（npm / Git / GitHub など） |
 | `misc/` | その他（分類に迷うものの一時置き場） |
 
