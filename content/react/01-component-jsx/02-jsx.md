@@ -24,9 +24,17 @@ related:
 ## コード例
 
 ```tsx
-const name = "Taro";
-<p className="greet">Hello, {name}</p>;
-{isLoggedIn ? <Home /> : <Login />}
+function Hello() {
+  const name = "Taro";
+  const title = <h1>ようこそ</h1>; // JSX を変数に入れる
+
+  return (
+    <div>
+      {title}
+      <p>Hello, {name}</p>
+    </div>
+  );
+}
 ```
 
 ## 注意
