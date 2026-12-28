@@ -14,7 +14,7 @@ function decode(p: string) {
 }
 
 /* ---- 開閉状態の記憶 (localStorage) ----
- * 開いたフォルダは、他のページに移動しても・再読み込みしても開いたまま。
+ * ページを移動すると、現在地までの階層だけを開いた状態に戻す（一覧が長くなりすぎないように）。
  * PC のサイドバーとスマホのドロワーで同じ状態を共有する。 */
 const OPEN_KEY = "dig:sidebar-open";
 const listeners = new Set<() => void>();
@@ -51,18 +51,16 @@ function useOpenState() {
   return { open, toggle };
 }
 
-/** 現在地までの階層（セクションとフォルダ）を開く。閉じる操作はしない */
-function openAncestors(current: string) {
-  const keys: string[] = [];
-  if (!["/", "/history", "/search"].includes(current)) {
-    const parts = current.split("/").filter(Boolean);
-    keys.push(parts[0] === "goals" ? "section:goals" : "section:notes");
-    for (let i = 1; i <= parts.length; i++)
-      keys.push("/" + parts.slice(0, i).join("/"));
-  }
-  const next = parseOpen(readOpenRaw());
-  if (keys.every((k) => next.has(k))) return;
-  keys.forEach((k) => next.add(k));
+/** 現在地までの階層を開き、ほかのフォルダは閉じる。「ゴール」「ノート」の見出しは閉じない */
+function openOnlyCurrent(current: string) {
+  if (["/", "/history", "/search"].includes(current)) return;
+  const parts = current.split("/").filter(Boolean);
+  const prev = parseOpen(readOpenRaw());
+  const next = new Set([...prev].filter((k) => k.startsWith("section:")));
+  next.add(parts[0] === "goals" ? "section:goals" : "section:notes");
+  for (let i = 1; i <= parts.length; i++)
+    next.add("/" + parts.slice(0, i).join("/"));
+  if (next.size === prev.size && [...next].every((k) => prev.has(k))) return;
   writeOpen(next);
 }
 
@@ -87,19 +85,6 @@ export type NavNode = {
 };
 
 const icons = {
-  search: (
-    <svg
-      width="16"
-      height="16"
-      viewBox="0 0 16 16"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1.5"
-    >
-      <circle cx="7" cy="7" r="4.5" />
-      <path d="M10.5 10.5L14 14" />
-    </svg>
-  ),
   goal: (
     <svg
       width="16"
@@ -124,19 +109,6 @@ const icons = {
     >
       <path d="M8 4c-1.5-1.2-3.5-1.5-5.5-1.2v9.6c2-.3 4 0 5.5 1.2 1.5-1.2 3.5-1.5 5.5-1.2V2.8C11.5 2.5 9.5 2.8 8 4z" />
       <path d="M8 4v9.6" />
-    </svg>
-  ),
-  history: (
-    <svg
-      width="16"
-      height="16"
-      viewBox="0 0 16 16"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1.5"
-    >
-      <circle cx="8" cy="8" r="6" />
-      <path d="M8 4.8V8l2.2 1.4" />
     </svg>
   ),
 };
@@ -181,31 +153,6 @@ function Branch({ children }: { children: React.ReactNode }) {
     <ul className="ml-[15px] space-y-px border-l border-line pl-2">
       {children}
     </ul>
-  );
-}
-
-/** アイコン付きのリンク（検索・履歴） */
-function TopLink({
-  href,
-  icon,
-  label,
-  active,
-}: {
-  href: string;
-  icon: React.ReactNode;
-  label: string;
-  active: boolean;
-}) {
-  return (
-    <li>
-      <Link
-        href={href}
-        className={`flex items-center gap-2.5 rounded-md px-2 py-1.5 ${active ? ACTIVE : "text-fg hover:bg-side-hover"}`}
-      >
-        <span className={active ? "" : "text-fg-2"}>{icon}</span>
-        <span className="font-medium">{label}</span>
-      </Link>
-    </li>
   );
 }
 
@@ -260,14 +207,13 @@ export function Sidebar({
 
   const navRef = useRef<HTMLElement>(null);
 
-  // ページを移動したら、現在地までの階層を開き、見える位置までスクロールする
+  // ページを移動したら、現在地までの階層だけを開き、見える位置までスクロールする
   useEffect(() => {
-    openAncestors(current);
+    openOnlyCurrent(current);
     // 開いた階層が描画されるのを待つ
     const id = requestAnimationFrame(() => revealCurrent(navRef.current));
     return () => cancelAnimationFrame(id);
   }, [current]);
-  const onHistory = current === "/history";
 
   return (
     <nav ref={navRef} className="text-sm">
@@ -303,19 +249,6 @@ export function Sidebar({
             />
           ))}
         </Section>
-
-        <TopLink
-          href="/search"
-          icon={icons.search}
-          label="検索"
-          active={current === "/search"}
-        />
-        <TopLink
-          href="/history"
-          icon={icons.history}
-          label="履歴"
-          active={onHistory}
-        />
       </ul>
     </nav>
   );

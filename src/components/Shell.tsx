@@ -29,6 +29,52 @@ function Logo() {
   );
 }
 
+/** 検索と履歴。いつも見えるように、ロゴの行に小さく置く */
+const TOOLS = [
+  {
+    href: "/search",
+    label: "検索",
+    hint: "検索（⌘K）",
+    icon: (
+      <>
+        <circle cx="7" cy="7" r="4.5" />
+        <path d="M10.5 10.5L14 14" />
+      </>
+    ),
+  },
+  {
+    href: "/history",
+    label: "履歴",
+    hint: "履歴",
+    icon: (
+      <>
+        <circle cx="8" cy="8" r="6" />
+        <path d="M8 4.8V8l2.2 1.4" />
+      </>
+    ),
+  },
+];
+
+function ToolLinks({ pathname, className }: { pathname: string; className: string }) {
+  return TOOLS.map((t) => {
+    const active = pathname === t.href;
+    return (
+      <Link
+        key={t.href}
+        href={t.href}
+        aria-label={t.label}
+        aria-current={active ? "page" : undefined}
+        title={t.hint}
+        className={`grid place-items-center rounded-md ${active ? "text-accent" : "text-fg-2 hover:text-fg"} ${className}`}
+      >
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5">
+          {t.icon}
+        </svg>
+      </Link>
+    );
+  });
+}
+
 export function Shell({
   tree,
   goals,
@@ -61,7 +107,7 @@ export function Shell({
 
   return (
     <div className="lg:flex">
-      {/* PC: ロゴ・検索・メニューをまとめたサイドバー */}
+      {/* PC: ロゴ・検索・履歴（固定）と、ゴール・ノートの一覧（スクロール） */}
       {collapsed && (
         <button
           type="button"
@@ -79,15 +125,18 @@ export function Shell({
       >
         <div className="flex items-center justify-between pt-4 pr-3 pb-3 pl-5">
           <Logo />
-          <button
-            type="button"
-            onClick={() => setSidebarCollapsed(true)}
-            aria-label="サイドバーを閉じる"
-            title="サイドバーを閉じる（Ctrl+\）"
-            className="grid size-7 place-items-center rounded-md text-muted hover:bg-side-hover hover:text-fg"
-          >
-            <PanelIcon />
-          </button>
+          <div className="flex items-center gap-0.5">
+            <ToolLinks pathname={pathname} className="size-7 hover:bg-side-hover" />
+            <button
+              type="button"
+              onClick={() => setSidebarCollapsed(true)}
+              aria-label="サイドバーを閉じる"
+              title="サイドバーを閉じる（Ctrl+\）"
+              className="grid size-7 place-items-center rounded-md text-muted hover:bg-side-hover hover:text-fg"
+            >
+              <PanelIcon />
+            </button>
+          </div>
         </div>
         <div className="flex-1 overflow-y-auto px-3 pb-6">
           <Sidebar tree={tree} goals={goals} pathname={pathname} />
@@ -124,16 +173,7 @@ export function Shell({
         </button>
         <Logo />
         <div className="flex flex-1 justify-end">
-          <Link
-            href="/search"
-            aria-label="検索"
-            className="grid size-9 place-items-center rounded-md text-fg-2 hover:bg-hover"
-          >
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5">
-              <circle cx="7" cy="7" r="4.5" />
-              <path d="M10.5 10.5L14 14" />
-            </svg>
-          </Link>
+          <ToolLinks pathname={pathname} className="size-9 hover:bg-hover" />
         </div>
       </header>
       {open && (
