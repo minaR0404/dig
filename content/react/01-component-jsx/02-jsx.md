@@ -6,6 +6,8 @@ tags: [react]
 created: 2026-12-14
 updated: 2026-12-28
 related:
+  - javascript/runtime/build
+  - web/rendering/dom
   - web/html/tag
   - web/html/attribute
   - react/component-jsx/component
@@ -15,8 +17,8 @@ related:
 
 ## ポイント
 
+- 書くのは**全部 JS**。最後は React や Next.js が HTML や DOM にして、画面に出す
 - `{}` の中にJSの**式**を書ける
-- `class` → `className`、`onclick` → `onClick`
 - タグは必ず閉じる（`<img />`）
 
 ## コード例
