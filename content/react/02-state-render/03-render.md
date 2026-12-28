@@ -3,8 +3,9 @@ title: レンダリング
 description: コンポーネントの関数を実行して、画面に出す中身を作ること。描画とも言う。
 tags: [react]
 created: 2026-12-17
-updated: 2026-12-26
+updated: 2026-12-28
 related:
+  - web/rendering/dom
   - web/rendering/browser-paint
   - react/component-jsx/component
   - react/component-jsx/jsx
@@ -16,7 +17,7 @@ related:
 ## ポイント
 
 - React がコンポーネントの**関数を実行**し、返ってきた JSX から画面を作る
-- 流れ：関数を実行 → JSX を受け取る → 実際の画面（HTML）に反映
+- 流れ：関数を実行 → JSX を受け取る → 実際の画面（DOM）に反映
 - 最初の1回が**初回レンダリング**、2回目以降が**再レンダリング**
 
 ## コード例
