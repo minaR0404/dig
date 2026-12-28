@@ -3,8 +3,9 @@ title: イベント処理
 description: クリックや入力に反応する。onClick や onChange に関数を渡す。
 tags: [react]
 created: 2026-12-16
-updated: 2026-12-26
+updated: 2026-12-28
 related:
+  - javascript/values-functions/callback
   - react/state-render/render
   - javascript/values-functions/arrow-function
   - react/state-render/use-state

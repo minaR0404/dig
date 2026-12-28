@@ -3,8 +3,9 @@ title: フォーム入力
 description: 入力値をstateで持ち、送信時に使う。
 tags: [react, form]
 created: 2026-12-14
-updated: 2026-12-26
+updated: 2026-12-28
 related:
+  - web/html/form-parts
   - react/state-render/use-state
   - react/event-form/event
   - typescript/react-types/react-types

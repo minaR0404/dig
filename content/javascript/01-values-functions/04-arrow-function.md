@@ -3,8 +3,9 @@ title: アロー関数
 description: "=> で書く短い関数。Reactのコードはほぼこれ。"
 tags: [javascript]
 created: 2026-12-16
-updated: 2026-12-26
+updated: 2026-12-28
 related:
+  - javascript/values-functions/callback
   - react/event-form/event
   - javascript/values-functions/array-methods
   - react/state-render/use-state
