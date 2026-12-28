@@ -6,6 +6,8 @@ tags: [javascript, runtime]
 created: 2026-12-28
 updated: 2026-12-28
 related:
+  - nextjs/setup/nextjs
+  - tools/build-tool/vite
   - javascript/runtime/engine
   - javascript/runtime/module
   - react/component-jsx/jsx
@@ -16,7 +18,7 @@ related:
 ## ポイント
 
 - ブラウザは **JSX も TypeScript も読めない**。届く前に普通の JS へ変換する
-- Next.js が自動で行う。`npm run dev` は書き換えるたびに、`npm run build` は公開前にまとめて
+- **Next.js や Vite** が自動で行う。`npm run dev` は書き換えるたびに、`npm run build` は公開前にまとめて
 - 型は変換のときに**消える**。動いているときには残っていない
 
 ## コード例

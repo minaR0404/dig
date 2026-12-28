@@ -1,4 +1,4 @@
 ---
-title: プロジェクト作成
-description: 新しいプロジェクトの始め方。
+title: Next.jsの始め方
+description: Next.js とは何かと、新しいプロジェクトの作り方。
 ---
