@@ -3,7 +3,9 @@ title: let / const
 description: 変数の宣言。基本は const。
 tags: [javascript]
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-28
+related:
+  - javascript/values-functions/object-array
 ---
 
 ## ポイント

@@ -16,7 +16,7 @@
 
 | フォルダ | トピック |
 | --- | --- |
-| `web/` | Web基礎（ネットワーク / HTTP / 認証 / セキュリティ / レンダリング） |
+| `web/` | Web基礎（ネットワーク / HTTP / 認証 / セキュリティ / HTML / レンダリング） |
 | `javascript/` | JavaScript |
 | `typescript/` | TypeScript |
 | `react/` | React |

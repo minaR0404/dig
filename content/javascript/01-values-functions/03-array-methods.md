@@ -3,8 +3,9 @@ title: 配列メソッド
 description: map / filter など。Reactのリスト表示で必須。
 tags: [javascript]
 created: 2026-12-14
-updated: 2026-12-26
+updated: 2026-12-28
 related:
+  - javascript/values-functions/object-array
   - javascript/values-functions/arrow-function
   - react/display/list-key
   - react/component-jsx/jsx

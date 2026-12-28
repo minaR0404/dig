@@ -4,8 +4,10 @@ fullName: JavaScript XML
 description: JSの中にHTMLっぽくUIを書ける構文。
 tags: [react]
 created: 2026-12-14
-updated: 2026-12-26
+updated: 2026-12-28
 related:
+  - web/html/tag
+  - web/html/attribute
   - react/component-jsx/component
   - react/display/conditional
   - react/event-form/event

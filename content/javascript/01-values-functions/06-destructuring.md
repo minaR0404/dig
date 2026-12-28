@@ -3,8 +3,9 @@ title: 分割代入
 description: オブジェクトや配列から、中身を取り出して変数にする書き方。
 tags: [javascript]
 created: 2026-12-16
-updated: 2026-12-26
+updated: 2026-12-28
 related:
+  - javascript/values-functions/object-array
   - react/component-jsx/props
   - react/state-render/use-state
 ---
