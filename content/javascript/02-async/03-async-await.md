@@ -1,6 +1,6 @@
 ---
 title: async / await
-description: 時間のかかる処理（通信など）を、上から順に読める形で書く。
+description: 通信などの結果が届くのを待ってから、次の行へ進む書き方。
 tags: [javascript, 非同期]
 created: 2026-12-14
 updated: 2026-12-28
