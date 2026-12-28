@@ -3,8 +3,9 @@ title: props
 description: 親から子コンポーネントへ渡す値。
 tags: [react]
 created: 2026-12-14
-updated: 2026-12-26
+updated: 2026-12-28
 related:
+  - typescript/react-types/props-type
   - react/component-jsx/parent-child
   - react/state-render/state
   - react/component-jsx/component

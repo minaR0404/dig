@@ -5,6 +5,7 @@ tags: [javascript]
 created: 2026-12-16
 updated: 2026-12-28
 related:
+  - typescript/react-types/props-type
   - javascript/values-functions/object-array
   - react/component-jsx/props
   - react/state-render/use-state
