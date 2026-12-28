@@ -1,6 +1,6 @@
 ---
 title: async / await
-description: 通信などの結果が届くのを待ってから、次の行へ進む書き方。
+description: 「結果が届いたら続きをやる」と書いておく方法。その間、ほかの処理は止まらない。
 tags: [javascript, 非同期]
 created: 2026-12-14
 updated: 2026-12-28
