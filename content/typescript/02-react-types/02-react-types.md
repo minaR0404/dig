@@ -3,8 +3,9 @@ title: Reactでよく見る型
 description: コードを読むときに頻出する型の一覧。
 tags: [typescript, react]
 created: 2026-12-14
-updated: 2026-12-26
+updated: 2026-12-29
 related:
+  - react/component-jsx/children
   - react/component-jsx/props
   - react/event-form/event
   - react/event-form/form
