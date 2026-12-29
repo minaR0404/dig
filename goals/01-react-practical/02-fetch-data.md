@@ -24,6 +24,8 @@ notes:
 ## 案件ではこう使う
 
 ```tsx
+type User = { id: number; name: string }; // User は自分で作る型
+
 function UsersPage() {
   const [users, setUsers] = useState<User[]>([]);
   const [loading, setLoading] = useState(true);
