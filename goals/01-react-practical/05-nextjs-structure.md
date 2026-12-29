@@ -11,6 +11,7 @@ check:
 notes:
   - nextjs/pages-urls/project-structure
   - nextjs/pages-urls/routing
+  - nextjs/pages-urls/dynamic-route
   - nextjs/pages-urls/layout
   - nextjs/server-client/server-client-components
 ---

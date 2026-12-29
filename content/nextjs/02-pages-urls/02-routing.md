@@ -1,31 +1,33 @@
 ---
 title: ルーティング
-description: フォルダを作るとページが増える。[id] で動的なURL。
+fullName: Routing
+description: どの URL で、どのページを表示するかの対応づけ。
 tags: [nextjs]
 created: 2026-12-14
-updated: 2026-12-26
+updated: 2026-12-29
 related:
   - nextjs/pages-urls/project-structure
-  - javascript/async/async-await
-  - javascript/values-functions/destructuring
+  - nextjs/pages-urls/dynamic-route
+  - nextjs/pages-urls/layout
 ---
 
 ## ポイント
 
-- フォルダ名 = URLの一部
-- `[id]` で動的な部分を受け取る
-- ページ移動は `<Link href="...">`
+- Next.js では、**フォルダを作って `page.tsx` を置く**だけで URL が増える
+- `app/users/page.tsx` を作ると、`/users` で開ける
+- `page.tsx` がないフォルダは、開いても 404 になる
 
 ## コード例
 
-```tsx
-// app/posts/[id]/page.tsx → /posts/123
-export default async function Page({ params }: { params: Promise<{ id: string }> }) {
-  const { id } = await params;
-  return <p>記事 {id}</p>;
-}
+```text
+app/
+  page.tsx          ← /
+  users/
+    page.tsx        ← /users
+    new/
+      page.tsx      ← /users/new
 ```
 
 ## 注意
 
-> ⚠️ `<a>` ではなく `<Link>` を使う（画面全体を再読み込みしない）。
+> ⚠️ ページの移動は `<a>` ではなく `<Link href="/users">` を使う。`<a>` だとページ全体が読み込み直され、state が消える。
