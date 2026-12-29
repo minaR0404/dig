@@ -1,10 +1,10 @@
 ---
 title: CORS
-fullName: Cross-Origin Resource Sharing
+fullName: Cross-Origin Resource Sharing（コルス）
 description: 別オリジンの API を呼んでいいか、サーバーが許可する仕組み。エラーの正体はブラウザのブロック。
 tags: [web, security]
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-29
 related:
   - web/security/origin
   - web/http/header
@@ -14,6 +14,8 @@ related:
 ---
 
 ## ポイント
+
+![API が返したデータを、許可の印があればブラウザが画面の JS に渡し、なければ捨てる図](/diagrams/cors.svg)
 
 - 別オリジンへの fetch は、サーバーが**許可のヘッダー**を返さないとブラウザが結果を捨てる
 - 許可するのは**サーバー側**（フロントのコードでは直せない）
