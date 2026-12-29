@@ -4,8 +4,9 @@ fullName: Uniform Resource Locator
 description: どのサーバーの、どのデータが欲しいかを表す住所。
 tags: [web]
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-29
 related:
+  - web/network/domain
   - web/network/dns
   - web/security/origin
   - web/network/https
