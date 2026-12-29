@@ -16,6 +16,10 @@ notes:
   - web/security/csrf
 ---
 
+## 流れ
+
+![API が返したデータを、許可の印があればブラウザが画面の JS に渡し、なければ捨てる図](/diagrams/cors.svg)
+
 ## 案件ではこう使う
 
 ```ts

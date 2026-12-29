@@ -1,6 +1,6 @@
 ---
 title: CORS
-fullName: Cross-Origin Resource Sharing
+fullName: Cross-Origin Resource Sharing（コルス）
 description: 別オリジンの API を呼んでいいか、サーバーが許可する仕組み。エラーの正体はブラウザのブロック。
 tags: [web, security]
 created: 2026-12-24
