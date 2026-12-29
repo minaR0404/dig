@@ -1,6 +1,6 @@
 ---
 title: CSRF
-fullName: Cross-Site Request Forgery
+fullName: Cross-Site Request Forgery（シーサーフ）
 description: ログイン中の人に、別サイトから勝手にリクエストを送らせる攻撃。
 tags: [web, security]
 created: 2026-12-25
