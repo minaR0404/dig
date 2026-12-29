@@ -3,8 +3,9 @@ title: layout.tsx
 description: 配下のページで共通の枠（ヘッダーなど）を作る。
 tags: [nextjs]
 created: 2026-12-16
-updated: 2026-12-26
+updated: 2026-12-29
 related:
+  - react/component-jsx/children
   - nextjs/pages-urls/project-structure
   - react/component-jsx/props
 ---

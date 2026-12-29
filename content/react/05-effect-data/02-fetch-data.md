@@ -3,7 +3,7 @@ title: APIからデータ取得
 description: useEffect + fetch でデータを取ってきて表示する。
 tags: [react, api]
 created: 2026-12-14
-updated: 2026-12-26
+updated: 2026-12-29
 related:
   - react/effect-data/use-effect
   - react/state-render/use-state
@@ -24,6 +24,8 @@ related:
 ## コード例
 
 ```tsx
+type User = { id: number; name: string }; // User は自分で作る型
+
 const [users, setUsers] = useState<User[]>([]);
 const [loading, setLoading] = useState(true);
 
