@@ -4,8 +4,9 @@ fullName: Cross-Origin Resource Sharing
 description: 別オリジンの API を呼んでいいか、サーバーが許可する仕組み。エラーの正体はブラウザのブロック。
 tags: [web, security]
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-29
 related:
+  - web/http/api
   - web/security/origin
   - web/http/header
   - web/http/method
