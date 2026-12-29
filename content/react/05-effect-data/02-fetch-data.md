@@ -5,6 +5,7 @@ tags: [react, api]
 created: 2026-12-14
 updated: 2026-12-29
 related:
+  - web/http/api
   - react/effect-data/use-effect
   - react/state-render/use-state
   - javascript/async/fetch
