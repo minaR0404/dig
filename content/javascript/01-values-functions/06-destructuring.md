@@ -3,7 +3,7 @@ title: 分割代入
 description: オブジェクトや配列から、中身を取り出して変数にする書き方。
 tags: [javascript]
 created: 2026-12-16
-updated: 2026-12-28
+updated: 2026-12-29
 related:
   - typescript/react-types/props-type
   - javascript/values-functions/object-array
@@ -20,6 +20,8 @@ related:
 ## コード例
 
 ```tsx
+type User = { id: number; name: string; email: string }; // User は自分で作る型
+
 const { name, email } = user; // user.name, user.email
 const [count, setCount] = useState(0); // 配列の1つ目と2つ目
 

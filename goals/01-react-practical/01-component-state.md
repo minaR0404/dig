@@ -28,6 +28,8 @@ notes:
 ## 案件ではこう使う
 
 ```tsx
+type User = { id: number; name: string }; // User は自分で作る型
+
 // 1行分の部品。user は親から props で受け取る
 function UserRow({ user }: { user: User }) {
   return <li>{user.name}</li>;
