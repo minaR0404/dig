@@ -1,9 +1,10 @@
 ---
 title: OAuth
+fullName: Open Authorization
 description: パスワードを渡さずに、別のサービスへ権限を貸す仕組み。「Googleでログイン」の土台。
 tags: [web, auth]
 created: 2026-12-25
-updated: 2026-12-27
+updated: 2026-12-29
 related:
   - web/auth/openid-connect
   - web/auth/token
