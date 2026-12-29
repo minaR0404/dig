@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 364" width="440" height="334" role="img" aria-label="XSS：攻撃者が投稿した JS が、ページを見た人のブラウザで動き、情報が盗まれる">
+  <style>
+    svg { --bg: #fbfbfa; --fg: #1f2023; --muted: #9a9a96; --box: #f3f2ee; --accent: #3a6b72; --bad: #b3403a; }
+    @media (prefers-color-scheme: dark) {
+      svg { --bg: #161716; --fg: #e9e8e3; --muted: #75756f; --box: #1d1e1d; --accent: #7fb0b5; --bad: #e58a84; }
+    }
+    text { font-family: "Hiragino Sans", "Yu Gothic UI", sans-serif; font-size: 13px; fill: var(--fg); text-anchor: middle; }
+    .name { font-weight: 700; font-size: 14px; }
+    .sub { font-size: 11px; }
+    .label { stroke: var(--bg); stroke-width: 6px; stroke-linejoin: round; paint-order: stroke; }
+    .box { fill: var(--box); stroke: var(--muted); }
+    .life { stroke: var(--muted); stroke-dasharray: 3 4; }
+    .arrow { stroke: var(--accent); stroke-width: 2; }
+    .head, .num { fill: var(--accent); }
+    .n { fill: var(--bg); font-weight: 700; font-size: 12px; }
+    .arrow.bad, .cross, .box.bad { stroke: var(--bad); }
+    .cross { stroke-width: 2.5; }
+    .head.bad, .num.bad, text.bad { fill: var(--bad); }
+    text.bad { font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path class="head" d="M0 0 L8 4 L0 8 z"/></marker>
+    <marker id="b" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path class="head bad" d="M0 0 L8 4 L0 8 z"/></marker>
+  </defs>
+
+  <line class="life" x1="96" y1="56" x2="96" y2="332"/>
+  <line class="life" x1="260" y1="56" x2="260" y2="224"/>
+  <line class="life" x1="424" y1="56" x2="424" y2="332"/>
+  <rect class="box" x="44" y="8" width="104" height="48" rx="6"/>
+  <text class="name" x="96" y="29">攻撃者</text>
+  <text class="sub" x="96" y="46">悪意のある人</text>
+  <rect class="box" x="208" y="8" width="104" height="48" rx="6"/>
+  <text class="name" x="260" y="29">サイト</text>
+  <text class="sub" x="260" y="46">掲示板など</text>
+  <rect class="box" x="372" y="8" width="104" height="48" rx="6"/>
+  <text class="name" x="424" y="29">ブラウザ</text>
+  <text class="sub" x="424" y="46">ページを見た人</text>
+  <circle class="num" cx="20" cy="104" r="11"/><text class="n" x="20" y="108">1</text>
+  <text class="label" x="178" y="94">JS 入りの投稿</text>
+  <line class="arrow" x1="98" y1="104" x2="258" y2="104" marker-end="url(#a)"/>
+  <circle class="num" cx="20" cy="156" r="11"/><text class="n" x="20" y="160">2</text>
+  <text class="label" x="342" y="146">ページを開く</text>
+  <line class="arrow" x1="422" y1="156" x2="262" y2="156" marker-end="url(#a)"/>
+  <circle class="num" cx="20" cy="208" r="11"/><text class="n" x="20" y="212">3</text>
+  <text class="label" x="342" y="198">投稿をそのまま表示</text>
+  <line class="arrow" x1="262" y1="208" x2="422" y2="208" marker-end="url(#a)"/>
+  <circle class="num bad" cx="20" cy="254" r="11"/><text class="n" x="20" y="258">4</text>
+  <rect class="box bad" x="372" y="236" width="104" height="36" rx="6"/>
+  <text x="424" y="259">JS が動く</text>
+  <circle class="num bad" cx="20" cy="324" r="11"/><text class="n" x="20" y="328">5</text>
+  <text class="label bad" x="260" y="314">ログイン中の情報などを盗む</text>
+  <line class="arrow bad" x1="422" y1="324" x2="98" y2="324" marker-end="url(#b)"/>
+</svg>
