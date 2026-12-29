@@ -3,8 +3,9 @@ title: 証明書
 description: そのドメインの本物のサーバーだと証明する、デジタルの身分証。
 tags: [web, network, security]
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2026-12-29
 related:
+  - web/network/domain
   - web/network/tls
   - web/network/https
   - web/network/dns

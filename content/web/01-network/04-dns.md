@@ -4,8 +4,9 @@ fullName: Domain Name System
 description: ドメイン名から、サーバーのIPアドレスを調べる仕組み。
 tags: [web]
 created: 2026-12-24
-updated: 2026-12-26
+updated: 2026-12-29
 related:
+  - web/network/domain
   - web/network/url
   - web/network/ip-address
 ---
