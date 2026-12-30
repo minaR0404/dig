@@ -6,6 +6,7 @@ created: 2026-12-30
 updated: 2026-12-30
 related:
   - database/sql/sql
+  - javascript/values-functions/parse
   - javascript/runtime/engine
   - tools/node/nodejs
   - web/http/request-response
@@ -13,11 +14,16 @@ related:
 
 ## ポイント
 
-![ブラウザがサーバーに HTTP で頼み、サーバーが DB に SQL で頼み、DB が読んで探した結果がブラウザまで戻る図](/diagrams/how-sql-runs.svg)
-
 - `SELECT` や `CREATE TABLE` は、ライブラリではなく**文法**。JS の `if` や `for` と同じ
-- JS を動かすのは JS エンジン、SQL を動かすのは **DB のソフト**（PostgreSQL など）。起動したまま、頼まれるのを待っている
-- 受け取った DB は「文法を確かめる → 速い探し方を考える → 探す」の順に進める
+- SQL を動かすのは **DB のソフト**（PostgreSQL など）。その正体は、**ずっと起動して待っているサーバーのプログラム**。Web サーバーと同じで、頼まれたら動いて結果を返す
+- SQL を受け取ると、中ではこう進む
+
+| 順 | DB がすること |
+| --- | --- |
+| 1 | 文を読んで、文法が正しいか確かめる（**パース**） |
+| 2 | どう探すと速いかを考える |
+| 3 | ディスクやメモリのデータから探す |
+| 4 | 結果を返す |
 
 ## コード例
 
