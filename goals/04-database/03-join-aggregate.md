@@ -16,17 +16,28 @@ notes:
   - database/sql/select
 ---
 
-## つなげ方
+## 案件ではこう使う
+
+### 1. 一覧に部署名を出す（JOIN）
 
 ![users の department_id と departments の id が同じ行をつなげ、部署のない Jiro は LEFT JOIN だと空で残り、JOIN だと消える図](/diagrams/join.svg)
 
-## 案件ではこう使う
+```sql
+SELECT users.name, departments.name AS department
+FROM users -- 全員を残したいので、users から始める
+LEFT JOIN departments ON departments.id = users.department_id;
+```
+
+### 2. 部署ごとの人数を数える（集計）
 
 ```sql
--- 部署ごとの人数（0人の部署も出す）
 SELECT departments.name, COUNT(users.id) AS members
-FROM departments
+FROM departments -- 全部の部署を残したいので、departments から始める
 LEFT JOIN users ON users.department_id = departments.id
-GROUP BY departments.id, departments.name
-ORDER BY members DESC;
+GROUP BY departments.id, departments.name;
 ```
+
+| name | members |
+| --- | --- |
+| 営業 | 1 |
+| 開発 | 1 |
