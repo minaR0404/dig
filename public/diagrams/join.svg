@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="440" height="293" role="img" aria-label="JOIN と LEFT JOIN の結果の違い">
+  <style>
+    svg { --bg: #fbfbfa; --fg: #1f2023; --muted: #9a9a96; --box: #f3f2ee; --accent: #3a6b72; --bad: #b3403a; }
+    @media (prefers-color-scheme: dark) {
+      svg { --bg: #161716; --fg: #e9e8e3; --muted: #75756f; --box: #1d1e1d; --accent: #7fb0b5; --bad: #e58a84; }
+    }
+    text { font-family: "Hiragino Sans", "Yu Gothic UI", sans-serif; font-size: 13px; fill: var(--fg); text-anchor: middle; }
+    .name { font-weight: 700; font-size: 14px; }
+    .sub { font-size: 11px; }
+    .label { stroke: var(--bg); stroke-width: 6px; stroke-linejoin: round; paint-order: stroke; }
+    .box { fill: var(--box); stroke: var(--muted); }
+    .life { stroke: var(--muted); stroke-dasharray: 3 4; }
+    .arrow { stroke: var(--accent); stroke-width: 2; }
+    .head, .num { fill: var(--accent); }
+    .n { fill: var(--bg); font-weight: 700; font-size: 12px; }
+    .arrow.bad, .cross, .box.bad { stroke: var(--bad); }
+    .cross { stroke-width: 2.5; }
+    .head.bad, .num.bad, text.bad { fill: var(--bad); }
+    text.bad { font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path class="head" d="M0 0 L8 4 L0 8 z"/></marker>
+    <marker id="b" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path class="head bad" d="M0 0 L8 4 L0 8 z"/></marker>
+  </defs>
+
+<style>.cell { fill: none; stroke: var(--muted); }</style>
+  <text class="name" x="102" y="22">users</text>
+  <rect class="box" x="12" y="30" width="70" height="26"/>
+  <text class="sub" x="47" y="47">name</text>
+  <rect class="box" x="82" y="30" width="110" height="26"/>
+  <text class="sub" x="137" y="47">department_id</text>
+  <rect class="cell" x="12" y="56" width="70" height="26"/>
+  <text x="47" y="73">Taro</text>
+  <rect class="cell" x="82" y="56" width="110" height="26"/>
+  <text x="137" y="73">1</text>
+  <rect class="cell" x="12" y="82" width="70" height="26"/>
+  <text x="47" y="99">Hanako</text>
+  <rect class="cell" x="82" y="82" width="110" height="26"/>
+  <text x="137" y="99">2</text>
+  <rect class="cell" x="12" y="108" width="70" height="26"/>
+  <text class="bad" x="47" y="125">Jiro</text>
+  <rect class="cell" x="82" y="108" width="110" height="26"/>
+  <text class="bad" x="137" y="125">（空）</text>
+  <text class="name" x="380" y="22">departments</text>
+  <rect class="box" x="300" y="30" width="50" height="26"/>
+  <text class="sub" x="325" y="47">id</text>
+  <rect class="box" x="350" y="30" width="110" height="26"/>
+  <text class="sub" x="405" y="47">name</text>
+  <rect class="cell" x="300" y="56" width="50" height="26"/>
+  <text x="325" y="73">1</text>
+  <rect class="cell" x="350" y="56" width="110" height="26"/>
+  <text x="405" y="73">営業</text>
+  <rect class="cell" x="300" y="82" width="50" height="26"/>
+  <text x="325" y="99">2</text>
+  <rect class="cell" x="350" y="82" width="110" height="26"/>
+  <text x="405" y="99">開発</text>
+  <line class="arrow" x1="194" y1="69" x2="298" y2="69" marker-end="url(#a)"/>
+  <line class="arrow" x1="194" y1="95" x2="298" y2="95" marker-end="url(#a)"/>
+  <text class="label" x="246" y="58">同じ番号</text>
+  <line class="arrow" x1="102" y1="140" x2="102" y2="172" marker-end="url(#a)"/>
+  <line class="arrow" x1="380" y1="140" x2="380" y2="172" marker-end="url(#a)"/>
+  <text class="name" x="102" y="196">LEFT JOIN</text>
+  <rect class="box" x="12" y="204" width="70" height="26"/>
+  <text class="sub" x="47" y="221">name</text>
+  <rect class="box" x="82" y="204" width="110" height="26"/>
+  <text class="sub" x="137" y="221">department</text>
+  <rect class="cell" x="12" y="230" width="70" height="26"/>
+  <text x="47" y="247">Taro</text>
+  <rect class="cell" x="82" y="230" width="110" height="26"/>
+  <text x="137" y="247">営業</text>
+  <rect class="cell" x="12" y="256" width="70" height="26"/>
+  <text x="47" y="273">Hanako</text>
+  <rect class="cell" x="82" y="256" width="110" height="26"/>
+  <text x="137" y="273">開発</text>
+  <rect class="cell" x="12" y="282" width="70" height="26"/>
+  <text class="bad" x="47" y="299">Jiro</text>
+  <rect class="cell" x="82" y="282" width="110" height="26"/>
+  <text class="bad" x="137" y="299">（空）</text>
+  <text class="name" x="380" y="196">JOIN</text>
+  <rect class="box" x="290" y="204" width="70" height="26"/>
+  <text class="sub" x="325" y="221">name</text>
+  <rect class="box" x="360" y="204" width="110" height="26"/>
+  <text class="sub" x="415" y="221">department</text>
+  <rect class="cell" x="290" y="230" width="70" height="26"/>
+  <text x="325" y="247">Taro</text>
+  <rect class="cell" x="360" y="230" width="110" height="26"/>
+  <text x="415" y="247">営業</text>
+  <rect class="cell" x="290" y="256" width="70" height="26"/>
+  <text x="325" y="273">Hanako</text>
+  <rect class="cell" x="360" y="256" width="110" height="26"/>
+  <text x="415" y="273">開発</text>
+  <text class="bad" x="380" y="301">Jiro は消える</text>
+</svg>

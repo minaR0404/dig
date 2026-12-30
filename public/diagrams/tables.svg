@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="440" height="275" role="img" aria-label="departments・users・roles・user_roles のつながり">
+  <style>
+    svg { --bg: #fbfbfa; --fg: #1f2023; --muted: #9a9a96; --box: #f3f2ee; --accent: #3a6b72; --bad: #b3403a; }
+    @media (prefers-color-scheme: dark) {
+      svg { --bg: #161716; --fg: #e9e8e3; --muted: #75756f; --box: #1d1e1d; --accent: #7fb0b5; --bad: #e58a84; }
+    }
+    text { font-family: "Hiragino Sans", "Yu Gothic UI", sans-serif; font-size: 13px; fill: var(--fg); text-anchor: middle; }
+    .name { font-weight: 700; font-size: 14px; }
+    .sub { font-size: 11px; }
+    .label { stroke: var(--bg); stroke-width: 6px; stroke-linejoin: round; paint-order: stroke; }
+    .box { fill: var(--box); stroke: var(--muted); }
+    .life { stroke: var(--muted); stroke-dasharray: 3 4; }
+    .arrow { stroke: var(--accent); stroke-width: 2; }
+    .head, .num { fill: var(--accent); }
+    .n { fill: var(--bg); font-weight: 700; font-size: 12px; }
+    .arrow.bad, .cross, .box.bad { stroke: var(--bad); }
+    .cross { stroke-width: 2.5; }
+    .head.bad, .num.bad, text.bad { fill: var(--bad); }
+    text.bad { font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path class="head" d="M0 0 L8 4 L0 8 z"/></marker>
+    <marker id="b" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path class="head bad" d="M0 0 L8 4 L0 8 z"/></marker>
+  </defs>
+
+<style>.key { fill: var(--accent); font-weight: 700; }</style>
+  <rect class="box" x="12" y="30" width="130" height="74" rx="6"/>
+  <text class="name" x="77" y="50">departments</text>
+  <line class="life" style="stroke-dasharray:none" x1="12" y1="58" x2="142" y2="58"/>
+  <text class="" x="77" y="75">id</text>
+  <text class="" x="77" y="97">name</text>
+  <rect class="box" x="190" y="30" width="130" height="118" rx="6"/>
+  <text class="name" x="255" y="50">users</text>
+  <line class="life" style="stroke-dasharray:none" x1="190" y1="58" x2="320" y2="58"/>
+  <text class="" x="255" y="75">id</text>
+  <text class="" x="255" y="97">name</text>
+  <text class="" x="255" y="119">email</text>
+  <text class="key" x="255" y="141">department_id</text>
+  <rect class="box" x="190" y="212" width="130" height="74" rx="6"/>
+  <text class="name" x="255" y="232">user_roles</text>
+  <line class="life" style="stroke-dasharray:none" x1="190" y1="240" x2="320" y2="240"/>
+  <text class="key" x="255" y="257">user_id</text>
+  <text class="key" x="255" y="279">role_id</text>
+  <rect class="box" x="350" y="212" width="118" height="74" rx="6"/>
+  <text class="name" x="409" y="232">roles</text>
+  <line class="life" style="stroke-dasharray:none" x1="350" y1="240" x2="468" y2="240"/>
+  <text class="" x="409" y="257">id</text>
+  <text class="" x="409" y="279">name</text>
+  <path class="arrow" fill="none" d="M190 136 H166 V70 H144" marker-end="url(#a)"/>
+  <text class="label" x="77" y="128">1対多</text>
+  <text class="sub" x="77" y="145">部署に何人もいる</text>
+  <path class="arrow" fill="none" d="M190 252 H166 V170 H340 V70 H322" marker-end="url(#a)"/>
+  <path class="arrow" fill="none" d="M320 274 H335 V252 H348" marker-end="url(#a)"/>
+  <text class="label" x="77" y="248">多対多</text>
+  <text class="sub" x="77" y="265">間に1つテーブルを置く</text>
+  <text class="sub key" x="409" y="110">色つき＝外部キー</text>
+  <text class="sub" x="409" y="126">矢印の先の id を指す</text>
+</svg>
