@@ -21,12 +21,19 @@ notes:
 ## 案件ではこう使う
 
 ```sql
+-- 成功したとき
 BEGIN;
-
 INSERT INTO users (name, email) VALUES ('Ken', 'ken@example.com')
 RETURNING id; -- 新しい id が返る（ここでは 4）
-
 INSERT INTO user_roles (user_id, role_id) VALUES (4, 1);
+COMMIT; -- 2つとも確定する
 
-COMMIT; -- どちらかが失敗していたら、代わりに ROLLBACK
+-- 失敗したとき
+BEGIN;
+INSERT INTO users (name, email) VALUES ('Mei', 'mei@example.com')
+RETURNING id; -- 5
+INSERT INTO user_roles (user_id, role_id) VALUES (5, 99); -- エラー：99 の権限はない
+ROLLBACK; -- BEGIN の前に戻る。Mei も残らない
 ```
+
+失敗したときに `ROLLBACK` を送るのは、アプリのコードの役目。ORM のトランザクション機能を使えば、自動で送ってくれる。
