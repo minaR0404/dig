@@ -11,9 +11,12 @@ check:
 notes:
   - aws/compute/compute-types
   - aws/compute/ec2
+  - aws/compute/ecr
   - aws/compute/ecs
   - aws/compute/lambda
-  - tools/container/container
+  - computer/isolation/container
+  - computer/isolation/virtual-machine
+  - computer/machine/os
 ---
 
 ## 選び方

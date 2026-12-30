@@ -1,4 +1,4 @@
 ---
-title: コンテナ
-description: どこでも同じように動かすための仕組み。
+title: コンテナの道具
+description: コンテナを作る・動かすための Docker。
 ---

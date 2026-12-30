@@ -6,7 +6,8 @@ tags: [aws]
 created: 2026-12-30
 updated: 2026-12-30
 related:
-  - tools/container/container
+  - computer/isolation/container
+  - aws/compute/ecr
   - aws/compute/compute-types
   - aws/compute/ec2
 ---
@@ -28,7 +29,7 @@ related:
 ```text
 新しい版を公開するとき
 
-1. コンテナを作り、ECR（コンテナの置き場所）に送る
+1. イメージを作り、ECR（イメージの置き場所）に送る
 2. 新しいタスク定義を作る
 3. サービスが、古いタスクを新しいタスクに入れ替える
 ```

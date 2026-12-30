@@ -8,7 +8,8 @@ related:
   - aws/compute/ec2
   - aws/compute/ecs
   - aws/compute/lambda
-  - tools/container/container
+  - computer/isolation/container
+  - computer/machine/os
 ---
 
 ## ポイント
