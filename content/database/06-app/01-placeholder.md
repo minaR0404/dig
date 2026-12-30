@@ -1,5 +1,5 @@
 ---
-title: プレースホルダ
+title: プレースホルダー
 fullName: Placeholder
 description: SQL の中に「あとで値が入る場所」を空けておく書き方。
 tags: [database, sql]
