@@ -7,6 +7,7 @@ created: 2026-12-30
 updated: 2026-12-30
 related:
   - database/kinds/database-types
+  - database/kinds/rds
   - database/kinds/aurora
   - database/sql/how-sql-runs
 ---
@@ -20,7 +21,7 @@ related:
 | 動かす場所 | 例 |
 | --- | --- |
 | 自分の PC | 開発用に入れる |
-| AWS | Aurora PostgreSQL、RDS |
+| AWS | RDS for PostgreSQL、Aurora PostgreSQL |
 | Azure | Azure Database for PostgreSQL |
 
 ## コード例

@@ -8,6 +8,7 @@ related:
   - database/kinds/database
   - database/sql/sql
   - database/kinds/postgresql
+  - database/kinds/rds
   - database/kinds/aurora
   - database/kinds/redis
   - database/kinds/dynamodb

@@ -1,11 +1,12 @@
 ---
 title: Aurora
 fullName: オーロラ
-description: AWS が管理してくれる RDB。PostgreSQL や MySQL と同じように使える。
+description: RDS の中で選べる、AWS 独自の RDB。PostgreSQL や MySQL と同じように使える。
 tags: [database, aws]
 created: 2026-12-30
 updated: 2026-12-30
 related:
+  - database/kinds/rds
   - database/kinds/postgresql
   - database/kinds/database-types
 ---
