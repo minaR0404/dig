@@ -9,6 +9,7 @@ related:
   - tools/container/docker
   - computer/isolation/container
   - aws/compute/ecs
+  - aws/compute/fargate
 ---
 
 ## ポイント
@@ -20,7 +21,8 @@ related:
 | 名前 | 役割 |
 | --- | --- |
 | ECR | イメージを**置く** |
-| ECS | コンテナを**動かす** |
+| ECS | コンテナを**管理する** |
+| Fargate / EC2 | コンテナを**動かす場所** |
 
 ## コード例
 

@@ -1,34 +1,35 @@
 ---
-title: EC2・ECS・Lambda の使い分け
-description: どこまで自分で面倒を見るかで選ぶ。
+title: 動かし方の選び方
+description: AWS でプログラムを動かすときの、よくある組み合わせ。
 tags: [aws]
 created: 2026-12-30
 updated: 2026-12-30
 related:
-  - aws/compute/ec2
   - aws/compute/ecs
+  - aws/compute/fargate
   - aws/compute/lambda
+  - aws/compute/ec2
   - computer/isolation/container
   - computer/machine/os
 ---
 
 ## ポイント
 
-- 迷ったら、**ずっと動く API は ECS（Fargate）**、**ときどき動く短い処理は Lambda**
+- 迷ったら、ずっと動く API は **ECS + Fargate**、ときどき動く短い処理は **Lambda**
 
-| | EC2 | ECS（Fargate） | Lambda |
+| 組み合わせ | 向くもの | OS の更新 | 料金 |
 | --- | --- | --- | --- |
-| 借りるもの | サーバー1台 | コンテナを動かす場所 | 関数を動かす場所 |
-| OS の更新 | **自分** | AWS | AWS |
-| 動き方 | ずっと動く | ずっと動く | **呼ばれたときだけ** |
-| 料金 | 動いている時間 | 動いている時間 | 実行した分だけ |
+| **ECS + Fargate**（定番） | ずっと動く API | AWS | 動いている時間 |
+| **Lambda** | ときどき動く、短い処理 | AWS | 実行した分だけ |
+| **EC2 だけ** | OS ごと自由に設定したいもの | 自分 | 動いている時間 |
+| **ECS + EC2** | コンテナを使い、サーバーも細かく選びたいもの | 自分 | 動いている時間 |
 
 ## コード例
 
 ```text
-ユーザー管理画面の API        → ECS（いつでもすぐ返事をしたい）
+ユーザー管理画面の API        → ECS + Fargate（いつでもすぐ返事をしたい）
 画像を置いたら縮小する        → Lambda（置かれたときだけ動けばよい）
-古いソフトを OS ごと動かす    → EC2（自由に設定したい）
+古いソフトを OS ごと動かす    → EC2 だけ（自由に設定したい）
 ```
 
 ## 注意

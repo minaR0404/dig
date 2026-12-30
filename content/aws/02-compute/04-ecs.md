@@ -1,21 +1,22 @@
 ---
-title: ECS と Fargate
-fullName: Elastic Container Service（イーシーエス） / ファーゲート
-description: コンテナを、決めた数だけ動かし続けてくれるサービス。
+title: ECS
+fullName: Elastic Container Service（イーシーエス）
+description: コンテナを管理するサービス。決めた数だけ動かし続ける。
 tags: [aws]
 created: 2026-12-30
 updated: 2026-12-30
 related:
   - computer/isolation/container
+  - aws/compute/fargate
+  - aws/compute/ec2
   - aws/compute/ecr
   - aws/compute/compute-types
-  - aws/compute/ec2
 ---
 
 ## ポイント
 
-- **ECS** は管理役。「このコンテナを2つ動かして」と決めると、落ちても自動で立て直す
-- **Fargate** は動かす場所。サーバーを自分で用意しなくて済む
+- **管理役**。「このコンテナを2つ動かして」と決めると、落ちても自動で立て直す
+- ECS だけでは動かす場所がない。**場所は Fargate か EC2 から選ぶ**のが基本
 - 出てくる言葉は3つ
 
 | 言葉 | 意味 |

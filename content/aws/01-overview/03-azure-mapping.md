@@ -17,7 +17,7 @@ related:
 | やること | AWS | Azure |
 | --- | --- | --- |
 | 仮想サーバー | EC2 | Virtual Machines |
-| コンテナを動かす | ECS（Fargate） | Container Apps |
+| コンテナを動かす | ECS + Fargate | Container Apps |
 | 関数だけ動かす | Lambda | Functions |
 | ファイルを置く | S3 | Blob Storage |
 | RDB | RDS、Aurora | Azure SQL、Azure Database for PostgreSQL |
