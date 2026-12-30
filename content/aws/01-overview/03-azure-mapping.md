@@ -3,9 +3,12 @@ title: Azure との対応
 description: AWS と Azure は、名前が違うだけで似た部品がそろっている。
 tags: [aws, azure]
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 related:
   - aws/overview/aws
+  - aws/iam/iam
+  - aws/network/vpc
+  - aws/monitoring/cloudwatch
   - azure/entra-id/entra-id
   - database/kinds/dynamodb
 ---

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 356" width="440" height="326" role="img" aria-label="ロードバランサー、アプリ、Aurora の順に、許可された通信だけが通る">
+  <style>
+    svg { --bg: #fbfbfa; --fg: #1f2023; --muted: #9a9a96; --box: #f3f2ee; --accent: #3a6b72; --bad: #b3403a; }
+    @media (prefers-color-scheme: dark) {
+      svg { --bg: #161716; --fg: #e9e8e3; --muted: #75756f; --box: #1d1e1d; --accent: #7fb0b5; --bad: #e58a84; }
+    }
+    text { font-family: "Hiragino Sans", "Yu Gothic UI", sans-serif; font-size: 13px; fill: var(--fg); text-anchor: middle; }
+    .name { font-weight: 700; font-size: 14px; }
+    .sub { font-size: 11px; }
+    .label { stroke: var(--bg); stroke-width: 6px; stroke-linejoin: round; paint-order: stroke; }
+    .box { fill: var(--box); stroke: var(--muted); }
+    .life { stroke: var(--muted); stroke-dasharray: 3 4; }
+    .arrow { stroke: var(--accent); stroke-width: 2; }
+    .head, .num { fill: var(--accent); }
+    .n { fill: var(--bg); font-weight: 700; font-size: 12px; }
+    .arrow.bad, .cross, .box.bad { stroke: var(--bad); }
+    .cross { stroke-width: 2.5; }
+    .head.bad, .num.bad, text.bad { fill: var(--bad); }
+    text.bad { font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path class="head" d="M0 0 L8 4 L0 8 z"/></marker>
+    <marker id="b" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path class="head bad" d="M0 0 L8 4 L0 8 z"/></marker>
+  </defs>
+
+<style>.zone { fill: none; stroke: var(--muted); stroke-dasharray: 4 4; } .zt { text-anchor: start; font-weight: 700; font-size: 12px; } .st { text-anchor: start; font-size: 12px; }</style>
+  <rect class="box" x="44" y="8" width="224" height="32" rx="6"/>
+  <text class="name" x="156" y="29">ブラウザ</text>
+  <rect class="zone" x="8" y="56" width="296" height="292" rx="8"/>
+  <text class="zt" x="20" y="75">VPC</text>
+  <rect class="zone" x="24" y="84" width="264" height="76" rx="8"/>
+  <text class="zt" x="36" y="103">パブリックサブネット</text>
+  <rect class="zone" x="24" y="172" width="264" height="76" rx="8"/>
+  <text class="zt" x="36" y="191">プライベートサブネット</text>
+  <rect class="zone" x="24" y="260" width="264" height="76" rx="8"/>
+  <text class="zt" x="36" y="279">プライベートサブネット（DB 用）</text>
+  <rect class="box" x="44" y="110" width="224" height="40" rx="6"/>
+  <text class="name" x="156" y="135">ロードバランサー</text>
+  <rect class="box" x="44" y="198" width="224" height="40" rx="6"/>
+  <text class="name" x="156" y="223">アプリ</text>
+  <rect class="box" x="44" y="286" width="224" height="40" rx="6"/>
+  <text class="name" x="156" y="311">Aurora</text>
+  <line class="arrow" x1="256" y1="40" x2="256" y2="108" marker-end="url(#a)"/>
+  <line class="arrow" x1="256" y1="150" x2="256" y2="196" marker-end="url(#a)"/>
+  <line class="arrow" x1="256" y1="238" x2="256" y2="284" marker-end="url(#a)"/>
+  <text class="st" x="322" y="126" style="font-weight:700">443番</text>
+  <text class="st" x="322" y="143">誰からでも</text>
+  <text class="st" x="322" y="214" style="font-weight:700">アプリのポート</text>
+  <text class="st" x="322" y="231">ロードバランサーから</text>
+  <text class="st" x="322" y="302" style="font-weight:700">5432番</text>
+  <text class="st" x="322" y="319">アプリからだけ</text>
+</svg>
