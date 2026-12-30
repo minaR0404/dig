@@ -8,6 +8,7 @@ updated: 2026-12-30
 related:
   - web/security/xss
   - database/sql/how-sql-runs
+  - database/app/placeholder
   - database/app/orm
 ---
 

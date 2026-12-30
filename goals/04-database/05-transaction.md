@@ -12,6 +12,7 @@ notes:
   - database/consistency/transaction
   - database/sql/write
   - database/sql/how-sql-runs
+  - database/app/placeholder
   - database/table/relation
 ---
 

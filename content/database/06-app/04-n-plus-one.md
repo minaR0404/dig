@@ -6,6 +6,7 @@ created: 2026-12-30
 updated: 2026-12-30
 related:
   - database/app/orm
+  - database/app/prisma
   - database/sql/join
   - database/performance/explain
 ---

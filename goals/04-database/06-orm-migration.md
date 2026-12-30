@@ -10,6 +10,7 @@ check:
     a: ファイルに残せば、全員の DB と本番に同じ変更を順番に当てられるから。
 notes:
   - database/app/orm
+  - database/app/prisma
   - database/app/n-plus-one
   - database/app/migration
   - database/sql/how-sql-runs
