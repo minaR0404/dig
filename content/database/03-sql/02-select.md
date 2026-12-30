@@ -5,6 +5,7 @@ tags: [database, sql]
 created: 2026-12-30
 updated: 2026-12-30
 related:
+  - database/sql/sql
   - database/table/table
   - database/sql/write
   - database/sql/join

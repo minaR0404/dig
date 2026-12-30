@@ -9,6 +9,7 @@ check:
   - q: 部署が決まっていない人を探すには？
     a: WHERE department_id IS NULL。= NULL では見つからない。
 notes:
+  - database/sql/sql
   - database/sql/select
   - database/sql/write
   - database/table/table

@@ -5,6 +5,7 @@ tags: [database]
 created: 2026-12-30
 updated: 2026-12-30
 related:
+  - database/sql/sql
   - database/kinds/aurora
   - database/table/table
   - web/auth/session
