@@ -34,7 +34,7 @@ LEFT JOIN departments ON departments.id = users.department_id;
 SELECT departments.name, COUNT(users.id) AS members
 FROM departments -- 全部の部署を残したいので、departments から始める
 LEFT JOIN users ON users.department_id = departments.id
-GROUP BY departments.id, departments.name;
+GROUP BY departments.id; -- id ごとにまとめる
 ```
 
 | name | members |
