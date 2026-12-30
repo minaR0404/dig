@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 436" width="440" height="400" role="img" aria-label="API の行、返事、ステータス、データの順に確かめて、原因を絞る流れ">
+  <style>
+    svg { --bg: #fbfbfa; --fg: #1f2023; --muted: #9a9a96; --box: #f3f2ee; --accent: #3a6b72; --bad: #b3403a; }
+    @media (prefers-color-scheme: dark) {
+      svg { --bg: #161716; --fg: #e9e8e3; --muted: #75756f; --box: #1d1e1d; --accent: #7fb0b5; --bad: #e58a84; }
+    }
+    text { font-family: "Hiragino Sans", "Yu Gothic UI", sans-serif; font-size: 13px; fill: var(--fg); text-anchor: middle; }
+    .name { font-weight: 700; font-size: 14px; }
+    .sub { font-size: 11px; }
+    .label { stroke: var(--bg); stroke-width: 6px; stroke-linejoin: round; paint-order: stroke; }
+    .box { fill: var(--box); stroke: var(--muted); }
+    .life { stroke: var(--muted); stroke-dasharray: 3 4; }
+    .arrow { stroke: var(--accent); stroke-width: 2; }
+    .head, .num { fill: var(--accent); }
+    .n { fill: var(--bg); font-weight: 700; font-size: 12px; }
+    .arrow.bad, .cross, .box.bad { stroke: var(--bad); }
+    .cross { stroke-width: 2.5; }
+    .head.bad, .num.bad, text.bad { fill: var(--bad); }
+    text.bad { font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path class="head" d="M0 0 L8 4 L0 8 z"/></marker>
+    <marker id="b" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path class="head bad" d="M0 0 L8 4 L0 8 z"/></marker>
+  </defs>
+
+  <line class="arrow" x1="118" y1="56" x2="118" y2="86" marker-end="url(#a)"/>
+  <text class="label" x="146" y="75">ある</text>
+  <line class="arrow bad" x1="188" y1="34" x2="268" y2="34" marker-end="url(#b)"/>
+  <text class="label bad" x="240" y="26">ない</text>
+  <rect class="box bad" x="270" y="12" width="200" height="44" rx="6"/>
+  <text x="370" y="31">JS が頼んでいない</text>
+  <text class="sub" x="370" y="47">→ Console を見る</text>
+  <rect class="box" x="48" y="12" width="140" height="44" rx="6"/>
+  <text class="name" x="118" y="39">API の行はある？</text>
+  <circle class="num" cx="20" cy="34" r="11"/><text class="n" x="20" y="38">1</text>
+  <line class="arrow" x1="118" y1="132" x2="118" y2="162" marker-end="url(#a)"/>
+  <text class="label" x="146" y="151">来た</text>
+  <line class="arrow bad" x1="188" y1="110" x2="268" y2="110" marker-end="url(#b)"/>
+  <text class="label bad" x="240" y="102">来ない</text>
+  <rect class="box bad" x="270" y="88" width="200" height="44" rx="6"/>
+  <text x="370" y="107">つながらない・CORS</text>
+  <text class="sub" x="370" y="123">→ Console を見る</text>
+  <rect class="box" x="48" y="88" width="140" height="44" rx="6"/>
+  <text class="name" x="118" y="115">返事は来た？</text>
+  <circle class="num" cx="20" cy="110" r="11"/><text class="n" x="20" y="114">2</text>
+  <line class="arrow" x1="118" y1="208" x2="118" y2="302" marker-end="url(#a)"/>
+  <text class="label" x="146" y="259">200</text>
+  <line class="arrow bad" x1="188" y1="186" x2="268" y2="186" marker-end="url(#b)"/>
+  <text class="label bad" x="240" y="178">4xx</text>
+  <rect class="box bad" x="270" y="164" width="200" height="44" rx="6"/>
+  <text x="370" y="183">頼み方の問題</text>
+  <text class="sub" x="370" y="199">→ URL・Payload を見る</text>
+  <path class="arrow bad" fill="none" d="M212 186 V250 H268" marker-end="url(#b)"/>
+  <text class="label bad" x="240" y="242">5xx</text>
+  <rect class="box bad" x="270" y="228" width="200" height="44" rx="6"/>
+  <text x="370" y="247">サーバーの中のエラー</text>
+  <text class="sub" x="370" y="263">→ サーバーのログを見る</text>
+  <rect class="box" x="48" y="164" width="140" height="44" rx="6"/>
+  <text class="name" x="118" y="191">ステータスは？</text>
+  <circle class="num" cx="20" cy="186" r="11"/><text class="n" x="20" y="190">3</text>
+  <line class="arrow" x1="118" y1="348" x2="118" y2="378" marker-end="url(#a)"/>
+  <text class="label" x="146" y="367">正しい</text>
+  <line class="arrow bad" x1="188" y1="326" x2="268" y2="326" marker-end="url(#b)"/>
+  <text class="label bad" x="240" y="318">違う</text>
+  <rect class="box bad" x="270" y="304" width="200" height="44" rx="6"/>
+  <text x="370" y="323">サーバーのデータの問題</text>
+  <text class="sub" x="370" y="339">→ Response を見る</text>
+  <rect class="box" x="48" y="304" width="140" height="44" rx="6"/>
+  <text class="name" x="118" y="331">データは正しい？</text>
+  <circle class="num" cx="20" cy="326" r="11"/><text class="n" x="20" y="330">4</text>
+  <rect class="box" x="48" y="380" width="200" height="44" rx="6"/>
+  <text x="148" y="399">画面側のコードの問題</text>
+  <text class="sub" x="148" y="415">→ Console・表示の部分を見る</text>
+</svg>
