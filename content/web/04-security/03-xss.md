@@ -4,10 +4,11 @@ fullName: Cross-Site Scripting
 description: 悪意のある JS をページに埋め込まれ、見た人のブラウザで動いてしまう攻撃。
 tags: [web, security]
 created: 2026-12-25
-updated: 2026-12-29
+updated: 2026-12-30
 related:
   - web/http/cookie
   - web/security/csrf
+  - web/security/sql-injection
   - react/component-jsx/jsx
 ---
 

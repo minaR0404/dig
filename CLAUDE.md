@@ -23,7 +23,7 @@
 | `nextjs/` | Next.js |
 | `azure/` | Azure（Entra ID など、社内で使うサービス） |
 | `tools/` | 開発ツール（npm / Git / GitHub など） |
-| `database/` | データベース（DBの種類 / テーブル設計 / SQL） |
+| `database/` | データベース（DBの種類 / テーブル設計 / SQL / 速さ / トランザクション / ORM） |
 | `misc/` | その他（分類に迷うものの一時置き場） |
 
 ### フォルダ構成 = 階層
