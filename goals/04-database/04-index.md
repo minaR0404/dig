@@ -28,7 +28,8 @@ notes:
 EXPLAIN ANALYZE SELECT * FROM users WHERE department_id = 5;
 
 -- 2. 索引を付ける
-CREATE INDEX users_department_id_idx ON users (department_id);
+CREATE INDEX users_department_id_idx -- 索引を作る（名前は自分で決める）
+ON users (department_id);            -- users 表の、department_id 列に
 
 -- 3. もう一度調べる → 索引が使われて、約0.1ms
 EXPLAIN ANALYZE SELECT * FROM users WHERE department_id = 5;

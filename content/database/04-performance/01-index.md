@@ -20,8 +20,9 @@ related:
 ## コード例
 
 ```sql
--- users の department_id に索引を付ける
-CREATE INDEX users_department_id_idx ON users (department_id);
+-- CREATE INDEX 索引の名前 ON 表 (列);
+CREATE INDEX users_department_id_idx -- 索引を作る（名前は自分で決める）
+ON users (department_id);            -- users 表の、department_id 列に
 ```
 
 ## 注意
