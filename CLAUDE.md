@@ -16,13 +16,15 @@
 
 | フォルダ | トピック |
 | --- | --- |
+| `computer/` | コンピューター（ハードウェアとOS / 仮想サーバーとコンテナ） |
 | `web/` | Web基礎（ネットワーク / HTTP / 認証 / セキュリティ / HTML / レンダリング） |
 | `javascript/` | JavaScript |
 | `typescript/` | TypeScript |
 | `react/` | React |
 | `nextjs/` | Next.js |
 | `azure/` | Azure（Entra ID など、社内で使うサービス） |
-| `tools/` | 開発ツール（npm / Git / GitHub など） |
+| `aws/` | AWS（全体像 / コンピューティング / ストレージ）。RDS などの DB は `database/` |
+| `tools/` | 開発ツール（npm / Git / GitHub / Docker など） |
 | `database/` | データベース（DBの種類 / テーブル設計 / SQL / 速さ / トランザクション / ORM） |
 | `misc/` | その他（分類に迷うものの一時置き場） |
 

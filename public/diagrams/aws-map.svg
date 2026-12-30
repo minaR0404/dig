@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 456" width="440" height="418" role="img" aria-label="Web アプリを AWS で動かすときの全体図">
+  <style>
+    svg { --bg: #fbfbfa; --fg: #1f2023; --muted: #9a9a96; --box: #f3f2ee; --accent: #3a6b72; --bad: #b3403a; }
+    @media (prefers-color-scheme: dark) {
+      svg { --bg: #161716; --fg: #e9e8e3; --muted: #75756f; --box: #1d1e1d; --accent: #7fb0b5; --bad: #e58a84; }
+    }
+    text { font-family: "Hiragino Sans", "Yu Gothic UI", sans-serif; font-size: 13px; fill: var(--fg); text-anchor: middle; }
+    .name { font-weight: 700; font-size: 14px; }
+    .sub { font-size: 11px; }
+    .label { stroke: var(--bg); stroke-width: 6px; stroke-linejoin: round; paint-order: stroke; }
+    .box { fill: var(--box); stroke: var(--muted); }
+    .life { stroke: var(--muted); stroke-dasharray: 3 4; }
+    .arrow { stroke: var(--accent); stroke-width: 2; }
+    .head, .num { fill: var(--accent); }
+    .n { fill: var(--bg); font-weight: 700; font-size: 12px; }
+    .arrow.bad, .cross, .box.bad { stroke: var(--bad); }
+    .cross { stroke-width: 2.5; }
+    .head.bad, .num.bad, text.bad { fill: var(--bad); }
+    text.bad { font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path class="head" d="M0 0 L8 4 L0 8 z"/></marker>
+    <marker id="b" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path class="head bad" d="M0 0 L8 4 L0 8 z"/></marker>
+  </defs>
+
+<style>.zone { fill: none; stroke: var(--muted); stroke-dasharray: 4 4; } .zt { text-anchor: start; font-weight: 700; } .st { text-anchor: start; font-size: 12px; }</style>
+  <rect class="box" x="44" y="8" width="236" height="32" rx="6"/>
+  <text class="name" x="162" y="29">ブラウザ</text>
+  <line class="arrow" x1="264" y1="40" x2="264" y2="130" marker-end="url(#a)"/>
+  <rect class="zone" x="8" y="60" width="296" height="388" rx="8"/>
+  <text class="zt" x="22" y="81">AWS（東京リージョン）</text>
+  <rect class="zone" x="30" y="92" width="264" height="204" rx="8"/>
+  <text class="zt" x="44" y="113">VPC（専用のネットワーク）</text>
+  <rect class="box" x="44" y="132" width="236" height="40" rx="6"/>
+  <text class="name" x="162" y="149">ロードバランサー</text>
+  <text class="sub" x="162" y="165">入口。アクセスを振り分ける</text>
+  <line class="arrow" x1="162" y1="172" x2="162" y2="186" marker-end="url(#a)"/>
+  <rect class="box" x="44" y="188" width="236" height="40" rx="6"/>
+  <text class="name" x="162" y="205">アプリ（ECS など）</text>
+  <text class="sub" x="162" y="221">プログラムが動く</text>
+  <line class="arrow" x1="162" y1="228" x2="162" y2="242" marker-end="url(#a)"/>
+  <rect class="box" x="44" y="244" width="236" height="40" rx="6"/>
+  <text class="name" x="162" y="261">Aurora</text>
+  <text class="sub" x="162" y="277">業務データ</text>
+  <path class="arrow" fill="none" d="M44 208 H19 V336 H42" marker-end="url(#a)"/>
+  <rect class="box" x="44" y="316" width="236" height="40" rx="6"/>
+  <text class="name" x="162" y="333">S3</text>
+  <text class="sub" x="162" y="349">画像などのファイル</text>
+  <rect class="box" x="44" y="392" width="236" height="40" rx="6"/>
+  <text class="name" x="162" y="409">CloudWatch</text>
+  <text class="sub" x="162" y="425">ログや、動きの記録</text>
+  <path class="arrow" fill="none" d="M19 336 V412 H42" marker-end="url(#a)"/>
+  <circle class="num" cx="326" cy="74" r="11"/><text class="n" x="326" y="78">1</text>
+  <text class="st" x="344" y="78">AWSの全体像</text>
+  <circle class="num" cx="326" cy="108" r="11"/><text class="n" x="326" y="112">4</text>
+  <text class="st" x="344" y="112">VPCとネットワーク</text>
+  <circle class="num" cx="326" cy="208" r="11"/><text class="n" x="326" y="212">2</text>
+  <text class="st" x="344" y="212">動かす場所</text>
+  <circle class="num" cx="326" cy="264" r="11"/><text class="n" x="326" y="268">3</text>
+  <text class="st" x="344" y="268">置く場所</text>
+  <circle class="num" cx="326" cy="306" r="11"/><text class="n" x="326" y="310">5</text>
+  <text class="st" x="344" y="310">IAM（使う許可）</text>
+  <circle class="num" cx="326" cy="336" r="11"/><text class="n" x="326" y="340">3</text>
+  <text class="st" x="344" y="340">置く場所</text>
+  <circle class="num" cx="326" cy="412" r="11"/><text class="n" x="326" y="416">6</text>
+  <text class="st" x="344" y="416">監視とコスト</text>
+</svg>
