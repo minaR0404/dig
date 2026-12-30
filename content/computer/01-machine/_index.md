@@ -1,4 +1,4 @@
 ---
-title: 機械とOS
-description: 機械の部品と、それを動かす OS。
+title: ハードウェアとOS
+description: 手で触れる部品と、それを動かす OS。
 ---

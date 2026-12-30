@@ -48,9 +48,9 @@
   <rect class="box" x="252" y="150" width="220" height="40" rx="6"/>
   <text class="name" x="362" y="175">OS（1つを共有）</text>
   <rect class="box" x="8" y="198" width="220" height="40" rx="6"/>
-  <text class="name" x="118" y="223">機械</text>
+  <text class="name" x="118" y="223">物理サーバー</text>
   <rect class="box" x="252" y="198" width="220" height="40" rx="6"/>
-  <text class="name" x="362" y="223">機械</text>
+  <text class="name" x="362" y="223">物理サーバー</text>
   <text class="sub" x="118" y="258">OS が1台ごとに入る。重い</text>
   <text class="sub" x="362" y="258">OS は1つで済む。軽い</text>
 </svg>

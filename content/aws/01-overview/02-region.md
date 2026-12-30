@@ -1,7 +1,7 @@
 ---
 title: リージョンと AZ
 fullName: Region / Availability Zone
-description: AWS の機械が、実際に置いてある場所。
+description: AWS のサーバーが、実際に置いてある場所。
 tags: [aws]
 created: 2026-12-30
 updated: 2026-12-30
