@@ -42,9 +42,11 @@
   <rect class="box" x="374" y="42" width="90" height="40" rx="6"/>
   <text class="name" x="419" y="67">アプリ</text>
   <rect class="box" x="8" y="150" width="220" height="40" rx="6"/>
-  <text class="name" x="118" y="175">分けるソフト</text>
+  <text class="name" x="118" y="167">ハイパーバイザー</text>
+  <text class="sub" x="118" y="183">仮想サーバーを作る係</text>
   <rect class="box" x="252" y="102" width="220" height="40" rx="6"/>
-  <text class="name" x="362" y="127">コンテナを動かすソフト</text>
+  <text class="name" x="362" y="119">コンテナランタイム</text>
+  <text class="sub" x="362" y="135">コンテナを起動する係（Docker など）</text>
   <rect class="box" x="252" y="150" width="220" height="40" rx="6"/>
   <text class="name" x="362" y="175">OS（1つを共有）</text>
   <rect class="box" x="8" y="198" width="220" height="40" rx="6"/>
