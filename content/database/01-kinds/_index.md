@@ -1,4 +1,4 @@
 ---
-title: DBの種類と製品
-description: どんな種類があり、何を選ぶか。
+title: DBとは何か
+description: DB の役割と、種類・製品。
 ---
