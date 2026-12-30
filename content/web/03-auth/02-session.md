@@ -3,8 +3,9 @@ title: セッション
 description: ログイン情報をサーバーに保存し、Cookie の ID で本人を見分ける方式。
 tags: [web, auth]
 created: 2026-12-24
-updated: 2026-12-27
+updated: 2026-12-30
 related:
+  - database/kinds/redis
   - web/auth/authentication
   - web/http/cookie
   - web/auth/token

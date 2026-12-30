@@ -7,7 +7,10 @@ updated: 2026-12-30
 related:
   - database/kinds/database
   - database/sql/sql
+  - database/kinds/postgresql
   - database/kinds/aurora
+  - database/kinds/redis
+  - database/kinds/dynamodb
   - database/table/table
   - web/auth/session
 ---
