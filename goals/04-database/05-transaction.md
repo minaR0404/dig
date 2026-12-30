@@ -11,6 +11,7 @@ check:
 notes:
   - database/consistency/transaction
   - database/sql/write
+  - database/sql/how-sql-runs
   - database/table/relation
 ---
 
@@ -20,20 +21,26 @@ notes:
 
 ## 案件ではこう使う
 
-```sql
--- 成功したとき
-BEGIN;
-INSERT INTO users (name, email) VALUES ('Ken', 'ken@example.com')
-RETURNING id; -- 新しい id が返る（ここでは 4）
-INSERT INTO user_roles (user_id, role_id) VALUES (4, 1);
-COMMIT; -- 2つとも確定する
+サーバーのコードから、SQL を1つずつ DB に送る。
 
--- 失敗したとき
-BEGIN;
-INSERT INTO users (name, email) VALUES ('Mei', 'mei@example.com')
-RETURNING id; -- 5
-INSERT INTO user_roles (user_id, role_id) VALUES (5, 99); -- エラー：99 の権限はない
-ROLLBACK; -- BEGIN の前に戻る。Mei も残らない
+```js
+try {
+  await db.query("BEGIN"); // ここから1セット
+
+  // 1. ユーザーを追加して、付いた id を受け取る
+  const result = await db.query(
+    "INSERT INTO users (name, email) VALUES ('Ken', 'ken@example.com') RETURNING id",
+  );
+  const userId = result.rows[0].id;
+
+  // 2. その人に権限を付ける（$1 に userId が入る）
+  await db.query("INSERT INTO user_roles (user_id, role_id) VALUES ($1, 1)", [userId]);
+
+  await db.query("COMMIT"); // 両方成功したら、確定
+} catch (error) {
+  await db.query("ROLLBACK"); // どこかで失敗したら、BEGIN の前に戻す
+  throw error;
+}
 ```
 
-失敗したときに `ROLLBACK` を送るのは、アプリのコードの役目。ORM のトランザクション機能を使えば、自動で送ってくれる。
+ORM のトランザクション機能を使えば、`COMMIT` と `ROLLBACK` は自動で送ってくれる。
