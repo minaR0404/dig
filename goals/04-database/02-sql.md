@@ -10,6 +10,7 @@ check:
     a: WHERE department_id IS NULL。= NULL では見つからない。
 notes:
   - database/sql/sql
+  - database/sql/how-sql-runs
   - database/sql/select
   - database/sql/write
   - database/table/table

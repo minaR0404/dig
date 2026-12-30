@@ -8,6 +8,7 @@ updated: 2026-12-30
 related:
   - database/kinds/database-types
   - database/table/table
+  - database/sql/how-sql-runs
   - database/sql/select
   - database/sql/write
 ---
