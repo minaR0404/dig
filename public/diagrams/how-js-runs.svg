@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 424" width="440" height="389" role="img" aria-label="コードを書いてから、ビルドされ、ブラウザのエンジンが実行するまでの順番">
+  <style>
+    svg { --bg: #fbfbfa; --fg: #1f2023; --muted: #9a9a96; --box: #f3f2ee; --accent: #3a6b72; --bad: #b3403a; }
+    @media (prefers-color-scheme: dark) {
+      svg { --bg: #161716; --fg: #e9e8e3; --muted: #75756f; --box: #1d1e1d; --accent: #7fb0b5; --bad: #e58a84; }
+    }
+    text { font-family: "Hiragino Sans", "Yu Gothic UI", sans-serif; font-size: 13px; fill: var(--fg); text-anchor: middle; }
+    .name { font-weight: 700; font-size: 14px; }
+    .sub { font-size: 11px; }
+    .label { stroke: var(--bg); stroke-width: 6px; stroke-linejoin: round; paint-order: stroke; }
+    .box { fill: var(--box); stroke: var(--muted); }
+    .life { stroke: var(--muted); stroke-dasharray: 3 4; }
+    .arrow { stroke: var(--accent); stroke-width: 2; }
+    .head, .num { fill: var(--accent); }
+    .n { fill: var(--bg); font-weight: 700; font-size: 12px; }
+    .arrow.bad, .cross, .box.bad { stroke: var(--bad); }
+    .cross { stroke-width: 2.5; }
+    .head.bad, .num.bad, text.bad { fill: var(--bad); }
+    text.bad { font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path class="head" d="M0 0 L8 4 L0 8 z"/></marker>
+    <marker id="b" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path class="head bad" d="M0 0 L8 4 L0 8 z"/></marker>
+  </defs>
+
+<style>.zone { fill: none; stroke: var(--muted); stroke-dasharray: 4 4; } .zt { text-anchor: start; font-weight: 700; } .dash { stroke: var(--bad); stroke-dasharray: 3 3; }</style>
+  <rect class="zone" x="40" y="6" width="270" height="156" rx="8"/>
+  <text class="zt" x="56" y="28">公開前（自分の PC など）</text>
+  <rect class="zone" x="40" y="196" width="270" height="220" rx="8"/>
+  <text class="zt" x="56" y="218">ページを開いたとき（ブラウザ）</text>
+  <circle class="num" cx="18" cy="60" r="11"/><text class="n" x="18" y="64">1</text>
+  <rect class="box" x="56" y="38" width="238" height="44" rx="6"/>
+  <text class="name" x="175" y="57">コードを書く</text>
+  <text class="sub" x="175" y="74">JSX・TypeScript</text>
+  <line class="arrow" x1="175" y1="82" x2="175" y2="102" marker-end="url(#a)"/>
+  <circle class="num" cx="18" cy="126" r="11"/><text class="n" x="18" y="130">2</text>
+  <rect class="box" x="56" y="104" width="238" height="44" rx="6"/>
+  <text class="name" x="175" y="123">ビルド</text>
+  <text class="sub" x="175" y="140">Next.js や Vite が、普通の JS に変換</text>
+  <line class="dash" x1="294" y1="126" x2="334" y2="126"/>
+  <text class="bad" style="text-anchor:start" x="340" y="123">型エラー</text>
+  <text class="sub" style="text-anchor:start" x="340" y="139">文法の間違いも出る</text>
+  <line class="arrow" x1="175" y1="148" x2="175" y2="194" marker-end="url(#a)"/>
+  <text class="label" x="206" y="178">公開</text>
+  <circle class="num" cx="18" cy="250" r="11"/><text class="n" x="18" y="254">3</text>
+  <rect class="box" x="56" y="228" width="238" height="44" rx="6"/>
+  <text class="name" x="175" y="247">JS が届く</text>
+  <text class="sub" x="175" y="264">まだ、ただの文字</text>
+  <line class="arrow" x1="175" y1="272" x2="175" y2="290" marker-end="url(#a)"/>
+  <circle class="num" cx="18" cy="314" r="11"/><text class="n" x="18" y="318">4</text>
+  <rect class="box" x="56" y="292" width="238" height="44" rx="6"/>
+  <text class="name" x="175" y="311">エンジンが読む（パース）</text>
+  <text class="sub" x="175" y="328">文法を確かめる</text>
+  <line class="dash" x1="294" y1="314" x2="334" y2="314"/>
+  <text class="bad" style="text-anchor:start" x="340" y="311">SyntaxError</text>
+  <text class="sub" style="text-anchor:start" x="340" y="327">ビルドなしのとき</text>
+  <line class="arrow" x1="175" y1="336" x2="175" y2="356" marker-end="url(#a)"/>
+  <circle class="num" cx="18" cy="380" r="11"/><text class="n" x="18" y="384">5</text>
+  <rect class="box" x="56" y="358" width="238" height="44" rx="6"/>
+  <text class="name" x="175" y="377">エンジンが実行する</text>
+  <text class="sub" x="175" y="394">上から順に動き、画面が変わる</text>
+  <line class="dash" x1="294" y1="380" x2="334" y2="380"/>
+  <text class="bad" style="text-anchor:start" x="340" y="377">○○ is not defined</text>
+  <text class="sub" style="text-anchor:start" x="340" y="393">知らない名前</text>
+</svg>
