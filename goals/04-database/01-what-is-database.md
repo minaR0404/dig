@@ -11,7 +11,11 @@ check:
 notes:
   - database/kinds/database
   - database/kinds/database-types
+  - database/kinds/postgresql
+  - database/kinds/rds
   - database/kinds/aurora
+  - database/kinds/redis
+  - database/kinds/dynamodb
   - database/sql/sql
   - database/sql/how-sql-runs
   - react/state-render/state
