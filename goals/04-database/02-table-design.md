@@ -9,8 +9,6 @@ check:
   - q: 1人が複数の権限を持てるようにするには？
     a: ユーザーと権限の間に、組み合わせを入れるテーブルを作る。
 notes:
-  - database/kinds/database-types
-  - database/kinds/aurora
   - database/table/table
   - database/table/primary-key
   - database/table/foreign-key
