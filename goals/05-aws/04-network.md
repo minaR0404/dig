@@ -11,6 +11,7 @@ check:
 notes:
   - aws/network/vpc
   - aws/network/subnet
+  - aws/network/gateway
   - aws/network/security-group
   - aws/network/load-balancer
   - web/network/network

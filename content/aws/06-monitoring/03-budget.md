@@ -8,7 +8,7 @@ updated: 2026-12-31
 related:
   - aws/overview/aws
   - aws/monitoring/cloudwatch
-  - aws/network/subnet
+  - aws/network/gateway
 ---
 
 ## ポイント

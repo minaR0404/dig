@@ -8,6 +8,7 @@ updated: 2026-12-31
 related:
   - web/network/network
   - aws/network/vpc
+  - aws/network/gateway
   - aws/network/security-group
   - aws/overview/region
 ---
@@ -26,13 +27,12 @@ related:
 ## コード例
 
 ```text
-プライベートの部屋から、外の API を呼びたいとき
-
-アプリ → NAT ゲートウェイ → インターネット
-
-中から外へは出られるが、外から中へは入ってこられない
+VPC
+ ├ パブリックサブネット     ロードバランサー、NAT ゲートウェイ
+ ├ プライベートサブネット   アプリ
+ └ プライベートサブネット   Aurora
 ```
 
 ## 注意
 
-> ⚠️ NAT ゲートウェイは、置いてあるだけで料金がかかる。試した後の消し忘れに注意。
+> ⚠️ 名前に「public」と付けても、パブリックにはならない。インターネットゲートウェイへの道があるかどうかで決まる。
