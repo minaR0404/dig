@@ -17,20 +17,30 @@ notes:
 
 ## 案件ではこう使う
 
-画像の保存で、エラーが出た。
+プロフィール画像の**表示はできるのに、保存だけ失敗する**。
+
+**1. エラーを読む**（大事な部分だけ）
 
 ```text
-User: arn:aws:sts::123456789012:assumed-role/my-app-task-role/abc
-is not authorized to perform: s3:PutObject
-on resource: "arn:aws:s3:::example-app-images/users/1.png"
-because no identity-based policy allows the s3:PutObject action
+my-app-task-role                ← 誰が
+is not authorized to perform:
+s3:PutObject                    ← 何を
+on resource:
+example-app-images/users/1.png  ← どれに
 ```
 
-| 読む場所 | 書いてあること | わかること |
-| --- | --- | --- |
-| `User` | `my-app-task-role` | **誰が**：アプリのロール |
-| `perform` | `s3:PutObject` | **何を**：S3 にファイルを置く |
-| `resource` | `example-app-images/users/1.png` | **どれに**：このバケットのファイル |
-| `because` | `no ... policy allows` | **なぜ**：許可が書かれていない |
+**2. ポリシーを見る**（`my-app-task-role` に付いているもの）
 
-→ `my-app-task-role` のポリシーに、`s3:PutObject` の許可を足す。`explicit deny` と出たら、許可を足しても直らない。どこかにある拒否を探す。
+```json
+"Action": ["s3:GetObject"]
+```
+
+`s3:PutObject` を探すと、見つからない。読む許可（Get）だけで、**置く許可（Put）がない**。だから表示だけできた。
+
+**3. 足りない許可を足す**
+
+```json
+"Action": ["s3:GetObject", "s3:PutObject"]
+```
+
+エラーに `explicit deny` とあれば、許可を足しても直らない。どこかにある拒否を探す。
