@@ -8,6 +8,7 @@ updated: 2026-12-31
 related:
   - aws/network/subnet
   - aws/network/vpc
+  - web/network/ip-address
   - aws/compute/ecr
   - aws/monitoring/budget
 ---
@@ -23,6 +24,7 @@ related:
 | 外から中へ | 入れる | **入れない** |
 | 料金 | 置くだけなら無料 | **置いてあるだけでかかる** |
 
+- **NAT**（Network Address Translation）は「アドレスの変換」。中だけで使う IP アドレスを、外で使えるものに置き換えて送り出す
 - NAT が必要なのは、プライベートに置いたアプリが、外の API を呼ぶときなど
 
 ## コード例
