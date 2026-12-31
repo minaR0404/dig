@@ -15,10 +15,6 @@ notes:
   - azure/entra-id/permission-role
 ---
 
-## 許可の決まり方
-
-![はっきり拒否されていれば AccessDenied、許可が書いてあれば実行でき、書いていなければ AccessDenied になる図](/diagrams/aws-iam.svg)
-
 ## 案件ではこう使う
 
 画像の保存で、エラーが出た。
