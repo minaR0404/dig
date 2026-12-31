@@ -14,13 +14,13 @@ related:
 ## ポイント
 
 - `FROM` が**2回以上**出てきたら、これ
-- 1つ目でビルドし、2つ目には**できあがったものだけ**を移す。料理でいうと、台所の道具は持っていかず、皿だけ運ぶ
-- 小さいほど送るのも起動も速く、余計なものがないので狙われる場所も減る
+- 1つ目は、**ビルドの結果（`dist`）を作るため**だけに使う。2つ目は新しいイメージから始めて、**結果だけをもらう**
+- 残るのは2つ目だけ。ビルドの道具や元のコードは、1つ目と一緒に捨てられる
 
 ## コード例
 
 ```dockerfile
-# 1. 作る場所
+# 1. 作る場所：dist を作る
 FROM node:24 AS build
 WORKDIR /app
 COPY package*.json ./
@@ -28,11 +28,12 @@ RUN npm ci
 COPY . .
 RUN npm run build
 
-# 2. 動かす場所（こちらだけが残る）
+# 2. 動かす場所：まっさらなイメージから始める（こちらだけが残る）
 FROM node:24-slim
 WORKDIR /app
 COPY package*.json ./
 RUN npm ci --omit=dev
+# 1 で作った dist だけをもらう
 COPY --from=build /app/dist ./dist
 CMD ["node", "dist/index.js"]
 ```
