@@ -6,6 +6,7 @@ tags: [aws]
 created: 2026-12-31
 updated: 2026-12-31
 related:
+  - web/network/network
   - aws/network/subnet
   - aws/network/security-group
   - web/network/ip-address

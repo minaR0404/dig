@@ -13,6 +13,8 @@ notes:
   - aws/network/subnet
   - aws/network/security-group
   - aws/network/load-balancer
+  - web/network/network
+  - web/network/port
   - web/network/tcp
 ---
 
