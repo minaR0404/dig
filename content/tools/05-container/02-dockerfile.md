@@ -8,11 +8,13 @@ updated: 2026-12-31
 related:
   - tools/container/docker
   - tools/container/multi-stage
+  - tools/container/secrets
   - tools/node/npm-install-ci
 ---
 
 ## ポイント
 
+- `node:24` は、**Linux と Node.js 24 が入った既製品のイメージ**。Docker Hub という公開の置き場所から取ってくる
 - 上から1行ずつ実行され、結果が**層**として積み重なる
 
 | 命令 | 意味 |

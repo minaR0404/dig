@@ -7,6 +7,7 @@ created: 2026-12-31
 updated: 2026-12-31
 related:
   - tools/container/docker
+  - tools/container/secrets
   - web/network/port
   - database/kinds/postgresql
 ---
@@ -30,7 +31,7 @@ services:
     image: postgres:18
     environment:
       POSTGRES_USER: app
-      POSTGRES_PASSWORD: secret
+      POSTGRES_PASSWORD: secret # 自分の PC だけの練習用。本番の値は書かない
     volumes:
       - db-data:/var/lib/postgresql
 

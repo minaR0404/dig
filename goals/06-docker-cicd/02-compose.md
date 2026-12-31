@@ -10,6 +10,7 @@ check:
     a: コンテナを消しても、DB のデータを残すため。
 notes:
   - tools/container/compose
+  - tools/container/secrets
   - tools/container/docker
   - web/network/port
   - database/kinds/postgresql
@@ -31,7 +32,7 @@ services:
     image: postgres:18
     environment:
       POSTGRES_USER: app
-      POSTGRES_PASSWORD: secret
+      POSTGRES_PASSWORD: secret # 自分の PC だけの練習用。本番の値は書かない
     volumes:
       - db-data:/var/lib/postgresql
     healthcheck:
