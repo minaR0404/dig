@@ -24,7 +24,7 @@
 | `nextjs/` | Next.js |
 | `azure/` | Azure（Entra ID など、社内で使うサービス） |
 | `aws/` | AWS（全体像 / コンピューティング / ストレージ / ネットワーク / 権限 / 監視とコスト）。RDS などの DB は `database/` |
-| `tools/` | 開発ツール（npm / Git / GitHub / Docker など） |
+| `tools/` | 開発ツール（npm / Git / GitHub / Docker / テスト / CI/CD など） |
 | `database/` | データベース（DBの種類 / テーブル設計 / SQL / 速さ / トランザクション / ORM） |
 | `misc/` | その他（分類に迷うものの一時置き場） |
 

@@ -1,4 +1,4 @@
 ---
 title: コンテナの道具
-description: コンテナを作る・動かすための Docker。
+description: Docker でコンテナを作り、まとめて動かす。
 ---

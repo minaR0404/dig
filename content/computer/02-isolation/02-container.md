@@ -10,6 +10,7 @@ related:
   - computer/machine/os
   - computer/machine/process
   - tools/container/docker
+  - tools/container/dockerfile
   - aws/compute/ecs
 ---
 

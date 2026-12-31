@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 212" width="440" height="194" role="img" aria-label="PR からマージ、本番に反映されるまでの流れ">
+  <style>
+    svg { --bg: #fbfbfa; --fg: #1f2023; --muted: #9a9a96; --box: #f3f2ee; --accent: #3a6b72; --bad: #b3403a; }
+    @media (prefers-color-scheme: dark) {
+      svg { --bg: #161716; --fg: #e9e8e3; --muted: #75756f; --box: #1d1e1d; --accent: #7fb0b5; --bad: #e58a84; }
+    }
+    text { font-family: "Hiragino Sans", "Yu Gothic UI", sans-serif; font-size: 13px; fill: var(--fg); text-anchor: middle; }
+    .name { font-weight: 700; font-size: 14px; }
+    .sub { font-size: 11px; }
+    .label { stroke: var(--bg); stroke-width: 6px; stroke-linejoin: round; paint-order: stroke; }
+    .box { fill: var(--box); stroke: var(--muted); }
+    .life { stroke: var(--muted); stroke-dasharray: 3 4; }
+    .arrow { stroke: var(--accent); stroke-width: 2; }
+    .head, .num { fill: var(--accent); }
+    .n { fill: var(--bg); font-weight: 700; font-size: 12px; }
+    .arrow.bad, .cross, .box.bad { stroke: var(--bad); }
+    .cross { stroke-width: 2.5; }
+    .head.bad, .num.bad, text.bad { fill: var(--bad); }
+    text.bad { font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path class="head" d="M0 0 L8 4 L0 8 z"/></marker>
+    <marker id="b" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path class="head bad" d="M0 0 L8 4 L0 8 z"/></marker>
+  </defs>
+
+<style>.zone { fill: none; stroke: var(--muted); stroke-dasharray: 4 4; } .zt { text-anchor: start; font-weight: 700; font-size: 12px; }</style>
+  <rect class="zone" x="8" y="8" width="464" height="84" rx="8"/>
+  <text class="zt" x="20" y="27">CI：確かめる</text>
+  <rect class="box" x="24" y="36" width="128" height="44" rx="6"/>
+  <text class="name" x="88" y="55">PR を出す</text>
+  <text class="sub" x="88" y="71">push するたび</text>
+  <rect class="box" x="176" y="36" width="128" height="44" rx="6"/>
+  <text class="name" x="240" y="55">自動チェック</text>
+  <text class="sub" x="240" y="71">lint・テスト・ビルド</text>
+  <rect class="box" x="328" y="36" width="128" height="44" rx="6"/>
+  <text class="name" x="392" y="55">マージ</text>
+  <text class="sub" x="392" y="71">main に取り込む</text>
+  <line class="arrow" x1="152" y1="58" x2="174" y2="58" marker-end="url(#a)"/>
+  <line class="arrow" x1="304" y1="58" x2="326" y2="58" marker-end="url(#a)"/>
+  <line class="arrow" x1="392" y1="80" x2="392" y2="146" marker-end="url(#a)"/>
+  <rect class="zone" x="8" y="118" width="464" height="84" rx="8"/>
+  <text class="zt" x="20" y="137">CD：届ける</text>
+  <rect class="box" x="328" y="148" width="128" height="44" rx="6"/>
+  <text class="name" x="392" y="167">イメージを作る</text>
+  <text class="sub" x="392" y="183">docker build</text>
+  <rect class="box" x="176" y="148" width="128" height="44" rx="6"/>
+  <text class="name" x="240" y="167">ECR に置く</text>
+  <text class="sub" x="240" y="183">docker push</text>
+  <rect class="box" x="24" y="148" width="128" height="44" rx="6"/>
+  <text class="name" x="88" y="167">ECS で動かす</text>
+  <text class="sub" x="88" y="183">新しいものに入れ替え</text>
+  <line class="arrow" x1="328" y1="170" x2="306" y2="170" marker-end="url(#a)"/>
+  <line class="arrow" x1="176" y1="170" x2="154" y2="170" marker-end="url(#a)"/>
+</svg>

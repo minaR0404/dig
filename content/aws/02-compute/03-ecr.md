@@ -7,6 +7,7 @@ created: 2026-12-30
 updated: 2026-12-30
 related:
   - tools/container/docker
+  - tools/ci-cd/cd
   - computer/isolation/container
   - aws/compute/ecs
   - aws/compute/fargate
