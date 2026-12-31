@@ -4,8 +4,9 @@ fullName: Process
 description: 実行中のプログラム1つのこと。
 tags: [computer]
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2026-12-31
 related:
+  - web/network/port
   - computer/machine/os
   - computer/machine/hardware
   - web/network/tcp

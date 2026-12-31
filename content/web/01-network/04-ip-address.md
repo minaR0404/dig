@@ -4,8 +4,10 @@ fullName: Internet Protocol Address
 description: ネットワーク上のコンピューターの住所。
 tags: [web, network]
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-31
 related:
+  - web/network/network
+  - web/network/port
   - web/network/dns
   - web/network/url
 ---

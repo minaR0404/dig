@@ -4,8 +4,9 @@ fullName: Transmission Control Protocol
 description: データを、抜けなく順番どおりに届けるための通信の決まり。
 tags: [web, network]
 created: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-31
 related:
+  - web/network/port
   - web/http/http
   - web/network/ip-address
   - web/network/url

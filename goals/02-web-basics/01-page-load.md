@@ -9,8 +9,10 @@ check:
   - q: HTML を受け取った後、ブラウザは何をする？
     a: HTML から DOM を作り、CSS を当てて画面に描画する。
 notes:
+  - web/network/network
   - web/network/url
   - web/network/ip-address
+  - web/network/port
   - web/network/dns
   - web/network/tcp
   - web/network/tls
