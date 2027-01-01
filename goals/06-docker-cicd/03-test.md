@@ -11,6 +11,7 @@ check:
 notes:
   - tools/test/test
   - tools/test/vitest
+  - tools/node/npx
 ---
 
 ## 案件ではこう使う
@@ -23,7 +24,11 @@ export function isAdult(age: number) {
 }
 ```
 
-画面を見ているだけでは、気づきにくい。テストがあれば、すぐに落ちる。
+画面を見ているだけでは、気づきにくい。テストを動かすと、**ターミナル**にこう出る。CI で動いたときは、GitHub のログに同じものが出る。
+
+```bash
+npx vitest run   # または npm test
+```
 
 ```text
 FAIL  age.test.ts > 18歳は成人
@@ -44,4 +49,4 @@ AssertionError: expected false to be true
 | `expected ... to be ...` | 実際の値と、期待した値 |
 | `age.test.ts:5:23` | **どの行**か |
 
-テストの書き方は、自分で API を作るときに練習する。ここでは、読めれば十分。
+テストを書くのは、AI に任せてよい。自分は読んで、**期待する値が仕事のルールと合っているか**を見る。たとえば、20歳からのサービスなら「18歳は成人」は間違い。

@@ -4,11 +4,12 @@ fullName: ヴィテスト
 description: JavaScript / TypeScript のテストを書いて、動かす道具。
 tags: [tools, typescript]
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 related:
   - tools/test/test
   - tools/build-tool/vite
   - tools/node/npm-scripts
+  - tools/node/npx
 ---
 
 ## ポイント

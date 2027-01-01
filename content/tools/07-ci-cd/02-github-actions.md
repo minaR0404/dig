@@ -4,16 +4,17 @@ fullName: ギットハブ アクションズ
 description: GitHub の上で、決めた作業を自動で動かす機能。
 tags: [tools]
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-01
 related:
   - tools/ci-cd/ci
+  - tools/test/lint
   - tools/node/npm-install-ci
   - tools/node/npm-scripts
 ---
 
 ## ポイント
 
-- `.github/workflows/` に、YAML で書いて置く
+- `.github/workflows/` に YAML で書いて置くだけで、GitHub が見つけて動かす
 - 読むのは3か所
 
 | 項目 | 意味 |

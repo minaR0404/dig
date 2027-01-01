@@ -1,4 +1,4 @@
 ---
-title: テスト
-description: コードが正しく動くかを、コードで確かめる。
+title: テストとlint
+description: コードに間違いがないかを、自動で確かめる。
 ---
