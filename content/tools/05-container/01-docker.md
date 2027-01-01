@@ -3,12 +3,13 @@ title: Docker
 fullName: ドッカー
 description: コンテナを作って、動かすための道具。
 tags: [tools]
-created: 2026-12-30
-updated: 2026-12-30
+created: 2026-12-31
+updated: 2026-12-31
 related:
   - computer/isolation/container
+  - tools/container/dockerfile
+  - tools/container/compose
   - aws/compute/ecr
-  - tools/node/npm-scripts
 ---
 
 ## ポイント
@@ -25,21 +26,15 @@ related:
 
 ## コード例
 
-```dockerfile
-# Node.js 入りのイメージから始める
-FROM node:24
-WORKDIR /app
-# コードを入れて、ライブラリを入れ、ビルドする
-COPY . .
-RUN npm ci
-RUN npm run build
-# コンテナを動かしたときに実行する
-CMD ["npm", "start"]
+```bash
+docker build -t my-app .            # Dockerfile からイメージを作る
+docker run -p 3000:3000 my-app      # コンテナを動かす（自分のPCの3000番 : 中の3000番）
 
-# 作る    docker build -t my-app .
-# 動かす  docker run -p 3000:3000 my-app
+docker ps                           # 動いているコンテナを見る
+docker logs コンテナID               # ログを見る
+docker stop コンテナID               # 止める
 ```
 
 ## 注意
 
-> ⚠️ パスワードを書いた `.env` を、イメージに入れない。`.dockerignore` に書いて除き、動かすときに渡す。
+> ⚠️ 使い終わったイメージやコンテナは、残ってディスクを埋めていく。ときどき `docker system df` で量を確かめる。
