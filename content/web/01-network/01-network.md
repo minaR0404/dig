@@ -7,6 +7,7 @@ created: 2026-12-31
 updated: 2027-01-02
 related:
   - web/network/server
+  - web/network/client
   - web/network/ip-address
   - web/network/port
   - aws/network/vpc

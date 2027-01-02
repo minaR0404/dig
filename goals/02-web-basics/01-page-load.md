@@ -11,6 +11,7 @@ check:
 notes:
   - web/network/network
   - web/network/server
+  - web/network/client
   - web/network/url
   - web/network/ip-address
   - web/network/port

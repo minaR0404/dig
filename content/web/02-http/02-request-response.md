@@ -6,6 +6,7 @@ created: 2026-12-24
 updated: 2027-01-02
 related:
   - web/network/server
+  - web/network/client
   - web/http/http
   - web/http/method
   - web/http/status-code

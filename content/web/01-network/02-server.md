@@ -1,12 +1,12 @@
 ---
-title: サーバーとクライアント
-fullName: Server / Client
-description: 頼まれて返す側がサーバー、頼む側がクライアント。
+title: サーバー
+fullName: Server（提供する側）
+description: 頼まれるのを待って、返事をする側。
 tags: [web, network]
 created: 2027-01-02
 updated: 2027-01-02
 related:
-  - web/http/request-response
+  - web/network/client
   - web/network/port
   - computer/machine/process
   - computer/isolation/virtual-machine
@@ -15,7 +15,7 @@ related:
 
 ## ポイント
 
-- レストランでいうと、料理を出す側がサーバー、注文する客がクライアント。ブラウザは、代表的なクライアント
+- 頼む側は**クライアント**と呼ぶ。レストランでいうと、料理を出すのがサーバー、注文する客がクライアント
 - 特別なコンピューターでなくてもよい。自分の PC も、`npm run dev` を動かしている間はサーバーになる
 - 同じ「サーバー」でも、場面によって指すものが違う
 
@@ -27,15 +27,15 @@ related:
 
 ## コード例
 
-```text
-ユーザー一覧の画面を開くと
+```js
+// server.js（node server.js で動かす）
+import http from "node:http";
 
-ブラウザ  →  API サーバー   「ユーザー一覧をください」
-             API サーバー  →  DB サーバー   「users の行をください」
-             API サーバー  ←  DB サーバー   行を返す
-ブラウザ  ←  API サーバー   JSON を返す
+const server = http.createServer((req, res) => {
+  res.end("hello"); // 頼まれたら、返事をする
+});
 
-API サーバーは、ブラウザから見ればサーバー、DB から見ればクライアント
+server.listen(8080); // 8080番で、頼まれるのを待つ
 ```
 
 ## 注意
