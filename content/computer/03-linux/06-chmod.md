@@ -25,18 +25,18 @@ related:
 ## コード例
 
 ```text
-755 の読み方
+数字で決める
+$ chmod 755 deploy.sh      → rwx r-x r-x
+$ chmod 600 secret.pem     → rw- --- ---
 
+755 の読み方
 7 = 4 + 2 + 1 → rwx   持ち主
 5 = 4     + 1 → r-x   グループ
 5 = 4     + 1 → r-x   その他
 
-$ chmod +x deploy.sh     全員に x を足す
-前  rw- r-- r--
-後  rwx r-x r-x          ← 3か所とも x が付いた
-
-$ chmod u+x deploy.sh    持ち主（user）だけに x を足す
-後  rwx r-- r--
+足す（前が rw- r-- r-- のとき）
+$ chmod +x deploy.sh       → rwx r-x r-x   3か所とも x が付く
+$ chmod u+x deploy.sh      → rwx r-- r--   持ち主（user）だけに付く
 ```
 
 ## 注意
