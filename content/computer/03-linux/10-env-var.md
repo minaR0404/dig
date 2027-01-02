@@ -22,7 +22,7 @@ related:
 
 ```bash
 export NAME=dig    # 環境変数を作る
-echo $NAME         # dig（$ を付けると中身になる）
+echo $NAME         # dig（$ を付けると中身になる。変数展開という）
 
 echo $PATH         # コマンドを探すフォルダの一覧（: 区切り）
 which node         # node がどこで見つかったか
