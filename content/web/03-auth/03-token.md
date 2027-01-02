@@ -4,13 +4,14 @@ fullName: JSON Web Token
 description: 本人情報を書き込んだ「通行証」を渡し、毎回それを見せる方式。
 tags: [web, auth]
 created: 2026-12-24
-updated: 2026-12-27
+updated: 2027-01-02
 related:
   - web/auth/authentication
   - web/auth/session
   - web/http/header
   - web/http/cookie
   - web/auth/oauth
+  - web/security/signature
 ---
 
 ## ポイント

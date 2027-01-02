@@ -3,11 +3,12 @@ title: Promise
 description: 「あとで届く値」を表すオブジェクト。
 tags: [javascript, 非同期]
 created: 2026-12-16
-updated: 2026-12-28
+updated: 2027-01-02
 related:
   - javascript/async/sync-async
   - javascript/async/async-await
   - javascript/async/fetch
+  - computer/execution/concurrency
 ---
 
 ## ポイント

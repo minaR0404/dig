@@ -4,12 +4,13 @@ fullName: Authentication
 description: 相手が誰なのかを確認すること。ログインがその代表。
 tags: [web, auth]
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-02
 related:
   - web/auth/authorization
   - web/auth/session
   - web/auth/token
   - web/http/error-status
+  - web/security/hash
 ---
 
 ## ポイント

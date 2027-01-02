@@ -3,11 +3,12 @@ title: オブジェクトと配列
 description: 複数の値をまとめる入れ物。名前で取り出すか、順番で取り出すか。
 tags: [javascript]
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2027-01-02
 related:
   - javascript/values-functions/let-const
   - javascript/values-functions/array-methods
   - javascript/values-functions/destructuring
+  - computer/execution/reference
 ---
 
 ## ポイント

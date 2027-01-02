@@ -4,10 +4,11 @@ fullName: Transaction
 description: いくつかの操作を1セットにして、全部成功か、全部なしのどちらかにする。
 tags: [database]
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2027-01-02
 related:
   - database/sql/write
   - database/table/foreign-key
+  - computer/execution/race-condition
 ---
 
 ## ポイント
