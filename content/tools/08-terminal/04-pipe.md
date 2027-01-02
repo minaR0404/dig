@@ -12,18 +12,21 @@ related:
 
 ## ポイント
 
-- **パイプ**：左の結果を、右のコマンドに渡す。小さなコマンドを、工場のラインのようにつなぐ
+- **パイプ**（`|`）：左の結果を、右のコマンドに渡す。小さなコマンドを、工場のラインのようにつなぐ
 - **リダイレクト**：結果を、画面ではなくファイルに書く。`>` は上書き、`>>` は後ろに足す
 - よくつなぐ相手：`grep`（その文字がある行だけ）、`tail`（最後の数行）、`wc -l`（行数を数える）
 
 ## コード例
 
 ```bash
-grep ERROR app.log                 # ERROR の行だけ出す
-grep ERROR app.log | tail -n 5     # そのうち、最後の5行だけ
-grep ERROR app.log | wc -l         # 何行あるか数える
+# パイプ（ | ）：ERROR の行だけにして → そのうち最後の5行だけ出す
+grep ERROR app.log | tail -n 5
 
-grep ERROR app.log > errors.txt    # 結果をファイルに書く
+# パイプ（ | ）：ERROR の行だけにして → 何行あるか数える
+grep ERROR app.log | wc -l
+
+# リダイレクト（ > ）：結果を、画面ではなくファイルに書く
+grep ERROR app.log > errors.txt
 ```
 
 ## 注意
