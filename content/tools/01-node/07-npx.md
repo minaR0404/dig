@@ -4,8 +4,9 @@ fullName: エヌピーエックス
 description: npm で入れた道具を、ターミナルから動かすコマンド。
 tags: [tools, npm]
 created: 2027-01-01
-updated: 2027-01-01
+updated: 2027-01-02
 related:
+  - tools/terminal/terminal
   - tools/node/npm
   - tools/node/npm-scripts
 ---

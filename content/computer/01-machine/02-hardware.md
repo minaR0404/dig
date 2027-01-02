@@ -4,8 +4,10 @@ fullName: CPU / Memory / Disk
 description: 代表的なハードウェア（手で触れる部品）。計算する・広げる・しまう、を受け持つ。
 tags: [computer]
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2027-01-02
 related:
+  - computer/machine/computer
+  - computer/machine/program
   - computer/machine/os
   - database/kinds/redis
 ---

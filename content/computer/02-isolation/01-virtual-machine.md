@@ -4,8 +4,9 @@ fullName: Virtual Machine（VM）
 description: 1台の物理サーバーの中に、ソフトで作った「もう1台のコンピューター」。
 tags: [computer]
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2027-01-02
 related:
+  - web/network/server
   - computer/machine/os
   - computer/isolation/container
   - aws/compute/ec2

@@ -4,8 +4,9 @@ fullName: Environment Variables / Secrets
 description: パスワードなどはイメージに入れず、動かすときに外から渡す。
 tags: [tools, aws]
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-02
 related:
+  - computer/linux/env-var
   - tools/container/docker
   - tools/container/compose
   - aws/compute/ecs
