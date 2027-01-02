@@ -6,6 +6,7 @@ tags: [tools, terminal]
 created: 2027-01-02
 updated: 2027-01-02
 related:
+  - computer/linux/wsl
   - tools/terminal/terminal
   - computer/machine/os
   - computer/linux/linux

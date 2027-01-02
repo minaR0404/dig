@@ -5,6 +5,7 @@ tags: [tools, terminal]
 created: 2027-01-02
 updated: 2027-01-02
 related:
+  - computer/machine/program
   - tools/terminal/shell
   - computer/linux/path
   - computer/linux/permission
@@ -12,6 +13,7 @@ related:
 
 ## ポイント
 
+- **コマンド**：シェルに打つ命令。`ls` のような名前で、決まったプログラムを動かす
 - 覚えるのは名前より、**何ができるか**。使い方は `--help` を付けるか、AI に聞けばよい
 
 | コマンド | すること |
