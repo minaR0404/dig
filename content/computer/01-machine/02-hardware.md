@@ -6,6 +6,7 @@ tags: [computer]
 created: 2026-12-30
 updated: 2027-01-02
 related:
+  - computer/machine/computer
   - computer/machine/program
   - computer/machine/os
   - database/kinds/redis

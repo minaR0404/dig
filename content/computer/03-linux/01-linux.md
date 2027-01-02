@@ -1,11 +1,12 @@
 ---
 title: Linux
 fullName: リナックス
-description: サーバーでよく使われる OS。無料で、誰でも中身を見て使える。
+description: サーバー用のコンピューターでよく使われる OS。無料で、誰でも中身を見て使える。
 tags: [computer, linux]
 created: 2027-01-02
 updated: 2027-01-02
 related:
+  - web/network/server
   - computer/machine/os
   - tools/terminal/shell
   - computer/isolation/container
@@ -14,7 +15,7 @@ related:
 
 ## ポイント
 
-- EC2、Docker のコンテナ、GitHub Actions の `ubuntu-latest` など、**開発で触るサーバーの多くが Linux**
+- EC2、Docker のコンテナ、GitHub Actions の `ubuntu-latest` など、**開発で触る環境の多くが Linux**
 - **ディストリビューション**：Linux に道具を足して、配りやすくまとめたもの。Ubuntu、Debian、Amazon Linux など
 - macOS は Linux ではないが、どちらも **UNIX** の流れをくむ。`ls` や `cd` など、基本のコマンドはほぼ同じ
 

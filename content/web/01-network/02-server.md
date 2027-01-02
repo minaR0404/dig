@@ -6,6 +6,7 @@ tags: [web, network]
 created: 2027-01-02
 updated: 2027-01-02
 related:
+  - computer/machine/computer
   - web/network/client
   - web/network/port
   - computer/machine/process

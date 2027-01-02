@@ -6,6 +6,7 @@ tags: [computer]
 created: 2027-01-02
 updated: 2027-01-02
 related:
+  - computer/machine/computer
   - computer/machine/process
   - computer/machine/hardware
   - computer/machine/os
