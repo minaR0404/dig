@@ -19,6 +19,9 @@ related:
 ## コード例
 
 ```bash
+# grep 探す文字 ファイル：ファイルの中から、その文字がある行を出す
+grep ERROR app.log
+
 # パイプ（ | ）：ERROR の行だけにして → そのうち最後の5行だけ出す
 grep ERROR app.log | tail -n 5
 

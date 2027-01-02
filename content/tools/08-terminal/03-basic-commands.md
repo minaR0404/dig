@@ -23,7 +23,7 @@ related:
 | `cd` | 移動する |
 | `cat` | 中身を全部出す |
 | `tail -f` | 最後の数行を出し、増えたら続けて出す（ログ向き） |
-| `grep` | その文字がある行だけ出す |
+| `grep 文字 ファイル` | ファイルの中から、その文字がある**行**を丸ごと出す |
 | `mkdir` | フォルダを作る |
 | `cp` / `mv` | コピー / 移動・名前の変更 |
 | `rm` | **消す**（`-r` フォルダごと、`-f` 確認なし） |
@@ -34,7 +34,7 @@ related:
 pwd                          # /home/taro/my-app
 ls -la                       # .env などの隠しファイルも見える
 cat package.json             # 中身を見る
-grep ERROR logs/app.log      # ERROR の行だけ出す
+grep ERROR logs/app.log      # app.log の中から、ERROR がある行を出す
 cp .env.example .env         # コピーして、自分用の設定を作る
 tail -f logs/app.log         # ログを見張る（Ctrl + C で終わる）
 ```
