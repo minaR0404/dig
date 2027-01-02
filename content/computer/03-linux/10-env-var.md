@@ -8,13 +8,14 @@ updated: 2027-01-02
 related:
   - computer/machine/process
   - tools/terminal/shell
+  - tools/terminal/shell-config
   - tools/container/secrets
 ---
 
 ## ポイント
 
 - 起動したプロセスに**引き継がれる**。コードを変えずに、設定だけ変えられる
-- **PATH** は特別な環境変数。シェルは、ここに書かれたフォルダからコマンドを探す
+- **PATH** は、コマンドを探すフォルダのリスト。`node` と打つと、シェルがこの中から `node` というプログラムのファイルを探して動かす
 - `command not found` は、「PATH の中に見つからない」という意味。**入れていない**か、**PATH に入っていない**か
 
 ## コード例
@@ -29,4 +30,4 @@ which node         # node がどこで見つかったか
 
 ## 注意
 
-> ⚠️ `export` は、そのターミナルを閉じると消える。ずっと使うものは、シェルの設定ファイル（zsh なら `~/.zshrc`）に書く。
+> ⚠️ `export` は、そのターミナルを閉じると消える。ずっと使うものは、**シェルの設定ファイル**（`~/.bashrc` など）に書く。

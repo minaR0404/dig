@@ -7,7 +7,7 @@ check:
   - q: "rm -rf を見つけたら、何を確かめる？"
     a: "消す場所。変数が入っているなら、空のときにどこを指すか。"
   - q: "動かす前に、安全に確かめる方法は？"
-    a: "危ない行の前に echo を付けて、実際に動くコマンドを文字で出してみる。"
+    a: "危ないコマンドの先頭に echo を付ける（echo rm -rf ...）。その行は実行されず、何が消えるのかが文字で出る。"
 notes:
   - tools/terminal/shell-script
   - tools/terminal/basic-commands

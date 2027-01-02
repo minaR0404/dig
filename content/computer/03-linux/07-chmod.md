@@ -6,6 +6,7 @@ tags: [computer, linux]
 created: 2027-01-02
 updated: 2027-01-02
 related:
+  - web/network/key-pair
   - computer/linux/permission
   - tools/terminal/shell-script
 ---
