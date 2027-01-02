@@ -3,13 +3,14 @@ title: 権限
 scene: 「Permission denied」と出たとき、原因を見つけて必要な分だけ直す。
 check:
   - q: "r・w・x は、それぞれ何？"
-    a: "読む、書く、実行する。"
+    a: "Read（読む）、Write（書く）、eXecute（実行する）。"
   - q: "sudo は何をする？"
     a: "そのコマンドだけ、何でもできる管理者（root）として動かす。"
   - q: "chmod 777 がよくないのはなぜ？"
     a: "誰でも読み書き・実行できるようになるから。足りない権限だけを足す。"
 notes:
   - computer/linux/permission
+  - computer/linux/chmod
   - tools/terminal/shell-script
 ---
 
@@ -28,7 +29,7 @@ $ ls -l deploy.sh
 どこにも `x`（実行）がない。足りないのは、これだけ。
 
 ```bash
-chmod +x deploy.sh
+chmod +x deploy.sh   # 実行（x）を足す。rwxr-xr-x になる
 ./deploy.sh
 ```
 
