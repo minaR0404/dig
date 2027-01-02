@@ -3,12 +3,13 @@ title: JSエンジン
 description: JS のコードを読み取って実行するプログラム。ブラウザや Node.js の中に入っている。
 tags: [javascript, runtime]
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2027-01-02
 related:
   - javascript/runtime/built-in
   - javascript/values-functions/parse
   - tools/node/nodejs
   - javascript/runtime/build
+  - computer/execution/jit
 ---
 
 ## ポイント

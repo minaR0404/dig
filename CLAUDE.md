@@ -16,7 +16,7 @@
 
 | フォルダ | トピック |
 | --- | --- |
-| `computer/` | コンピューター（ハードウェアとOS / 仮想サーバーとコンテナ / Linux） |
+| `computer/` | コンピューター（ハードウェアとOS / 仮想サーバーとコンテナ / Linux / プログラムの実行） |
 | `web/` | Web基礎（ネットワーク / HTTP / 認証 / セキュリティ / HTML / レンダリング） |
 | `javascript/` | JavaScript |
 | `typescript/` | TypeScript |

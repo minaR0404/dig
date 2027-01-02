@@ -11,6 +11,7 @@ related:
   - computer/machine/hardware
   - computer/machine/os
   - javascript/runtime/engine
+  - computer/execution/machine-code
 ---
 
 ## ポイント
