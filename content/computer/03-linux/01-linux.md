@@ -6,6 +6,7 @@ tags: [computer, linux]
 created: 2027-01-02
 updated: 2027-01-02
 related:
+  - computer/linux/unix
   - web/network/server
   - computer/machine/os
   - tools/terminal/shell

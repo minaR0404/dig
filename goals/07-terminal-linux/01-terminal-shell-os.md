@@ -13,6 +13,7 @@ notes:
   - tools/terminal/shell
   - computer/machine/os
   - computer/linux/linux
+  - computer/linux/unix
 ---
 
 ## 流れ
