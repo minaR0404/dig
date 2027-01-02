@@ -11,6 +11,9 @@ check:
 notes:
   - computer/linux/permission
   - computer/linux/chmod
+  - computer/linux/user-group
+  - computer/linux/root
+  - computer/linux/sudo
   - tools/terminal/shell-script
 ---
 

@@ -6,6 +6,9 @@ tags: [computer, linux]
 created: 2027-01-02
 updated: 2027-01-02
 related:
+  - computer/linux/user-group
+  - computer/linux/root
+  - computer/linux/sudo
   - computer/linux/chmod
   - computer/linux/linux
   - tools/terminal/basic-commands
@@ -15,7 +18,7 @@ related:
 ## ポイント
 
 - できることは3つ。**r**（Read：読む）、**w**（Write：書く）、**x**（eXecute：実行する）
-- **root** は何でもできる管理者。`sudo` を付けると、そのコマンドだけ管理者として動かす
+- 管理者の **root** だけは、この権限に関係なく、ほぼ何でもできる
 - 「誰が」は、そのコンピューターを使う人を3つに分ける
 
 | 誰が | 意味 |
