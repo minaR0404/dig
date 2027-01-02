@@ -19,7 +19,7 @@ const STAGES: StageDef[] = [
   { title: "画面", notes: ["react", "nextjs", "web/rendering"] },
   { title: "裏側", notes: ["database", "web/auth", "web/security"], future: ["API を作る"] },
   { title: "動かす", notes: ["aws", "azure", "tools/ci-cd"] },
-  { title: "道具", notes: ["tools", "tools/test"], side: true },
+  { title: "道具", notes: ["tools", "tools/terminal", "tools/test"], side: true },
 ];
 
 /** href がないものは「これから」の分野 */
