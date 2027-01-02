@@ -4,8 +4,9 @@ fullName: Transport Layer Security
 description: 通信を暗号化するための決まり。HTTPS の「S」の正体。
 tags: [web, network, security]
 created: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-02
 related:
+  - web/network/key-pair
   - web/http/http
   - web/network/tcp
   - web/network/certificate
