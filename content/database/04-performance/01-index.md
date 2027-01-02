@@ -4,11 +4,12 @@ fullName: Index
 description: 本の索引と同じ。どこにあるかを先に並べておき、全部を見なくて済むようにする。
 tags: [database]
 created: 2026-12-30
-updated: 2026-12-30
+updated: 2027-01-02
 related:
   - database/performance/explain
   - database/table/primary-key
   - database/table/foreign-key
+  - computer/data-structure/complexity
 ---
 
 ## ポイント

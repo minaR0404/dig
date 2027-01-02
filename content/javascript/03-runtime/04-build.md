@@ -4,7 +4,7 @@ fullName: Build
 description: 書いたコードを、ブラウザが読める形に変換してまとめること。
 tags: [javascript, runtime]
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2027-01-02
 related:
   - nextjs/setup/nextjs
   - tools/build-tool/vite
@@ -13,6 +13,7 @@ related:
   - react/component-jsx/jsx
   - typescript/writing-types/type-annotation
   - tools/node/npm-scripts
+  - computer/execution/transpile
 ---
 
 ## ポイント

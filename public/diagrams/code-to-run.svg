@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 368" width="440" height="337" role="img" aria-label="C は動かす前に機械語へ翻訳し、Python はインタプリタが読みながら動かし、TypeScript は JavaScript に変換してからエンジンが動かす">
+  <style>
+    svg { --bg: #fbfbfa; --fg: #1f2023; --muted: #9a9a96; --box: #f3f2ee; --accent: #3a6b72; --bad: #b3403a; }
+    @media (prefers-color-scheme: dark) {
+      svg { --bg: #161716; --fg: #e9e8e3; --muted: #75756f; --box: #1d1e1d; --accent: #7fb0b5; --bad: #e58a84; }
+    }
+    text { font-family: "Hiragino Sans", "Yu Gothic UI", sans-serif; font-size: 13px; fill: var(--fg); text-anchor: middle; }
+    .name { font-weight: 700; font-size: 14px; }
+    .sub { font-size: 11px; }
+    .label { stroke: var(--bg); stroke-width: 6px; stroke-linejoin: round; paint-order: stroke; }
+    .box { fill: var(--box); stroke: var(--muted); }
+    .life { stroke: var(--muted); stroke-dasharray: 3 4; }
+    .arrow { stroke: var(--accent); stroke-width: 2; }
+    .head, .num { fill: var(--accent); }
+    .n { fill: var(--bg); font-weight: 700; font-size: 12px; }
+    .arrow.bad, .cross, .box.bad { stroke: var(--bad); }
+    .cross { stroke-width: 2.5; }
+    .head.bad, .num.bad, text.bad { fill: var(--bad); }
+    text.bad { font-weight: 700; }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path class="head" d="M0 0 L8 4 L0 8 z"/></marker>
+    <marker id="b" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path class="head bad" d="M0 0 L8 4 L0 8 z"/></marker>
+  </defs>
+
+  <rect class="box" x="14" y="8" width="132" height="48" rx="6"/>
+  <text class="name" x="80" y="29">C</text>
+  <text class="sub" x="80" y="46">書いたコード</text>
+  <rect class="box" x="174" y="8" width="132" height="48" rx="6"/>
+  <text class="name" x="240" y="29">Python</text>
+  <text class="sub" x="240" y="46">書いたコード</text>
+  <rect class="box" x="334" y="8" width="132" height="48" rx="6"/>
+  <text class="name" x="400" y="29">TypeScript</text>
+  <text class="sub" x="400" y="46">書いたコード</text>
+  <line class="life" x1="8" y1="190" x2="472" y2="190"/>
+  <line class="arrow" x1="80" y1="56" x2="80" y2="110" marker-end="url(#a)"/>
+  <text class="label" x="80" y="87">コンパイル</text>
+  <line class="arrow" x1="400" y1="56" x2="400" y2="110" marker-end="url(#a)"/>
+  <text class="label" x="400" y="87">トランスパイル</text>
+  <rect class="box" x="14" y="112" width="132" height="48" rx="6"/>
+  <text class="name" x="80" y="133">機械語</text>
+  <text class="sub" x="80" y="150">ファイルになる</text>
+  <rect class="box" x="334" y="112" width="132" height="48" rx="6"/>
+  <text class="name" x="400" y="133">JavaScript</text>
+  <text class="sub" x="400" y="150">型が消える</text>
+  <line class="arrow" x1="80" y1="160" x2="80" y2="318" marker-end="url(#a)"/>
+  <line class="arrow" x1="240" y1="56" x2="240" y2="222" marker-end="url(#a)"/>
+  <line class="arrow" x1="400" y1="160" x2="400" y2="222" marker-end="url(#a)"/>
+  <rect class="box" x="174" y="224" width="132" height="48" rx="6"/>
+  <text class="name" x="240" y="245">インタプリタ</text>
+  <text class="sub" x="240" y="262">読みながら動かす</text>
+  <rect class="box" x="334" y="224" width="132" height="48" rx="6"/>
+  <text class="name" x="400" y="245">エンジン</text>
+  <text class="sub" x="400" y="262">JIT で動かす</text>
+  <line class="arrow" x1="240" y1="272" x2="240" y2="318" marker-end="url(#a)"/>
+  <line class="arrow" x1="400" y1="272" x2="400" y2="318" marker-end="url(#a)"/>
+  <text class="label sub" x="160" y="182">↑ 動かす前</text>
+  <text class="label sub" x="160" y="206">↓ 動かすとき</text>
+  <rect class="box" x="14" y="320" width="452" height="40" rx="6"/>
+  <text class="name" x="240" y="345">CPU（機械語を実行する）</text>
+</svg>

@@ -4,11 +4,12 @@ fullName: Synchronous / Asynchronous
 description: 時間のかかる処理を待つ間、ほかのことができるかどうかの違い。
 tags: [javascript, 非同期]
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2027-01-02
 related:
   - javascript/async/async-await
   - javascript/async/fetch
   - javascript/page-control/dom-event
+  - computer/execution/thread
 ---
 
 ## ポイント
