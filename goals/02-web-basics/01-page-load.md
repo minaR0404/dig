@@ -10,6 +10,7 @@ check:
     a: HTML から DOM を作り、CSS を当てて画面に描画する。
 notes:
   - web/network/network
+  - web/network/server
   - web/network/url
   - web/network/ip-address
   - web/network/port

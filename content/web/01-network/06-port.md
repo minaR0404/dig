@@ -4,8 +4,9 @@ fullName: Port
 description: 1台のコンピューターの中で、どのアプリ宛ての通信かを見分ける番号。
 tags: [web, network]
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-02
 related:
+  - web/network/server
   - web/network/ip-address
   - web/network/tcp
   - computer/machine/process
